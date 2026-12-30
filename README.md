@@ -46,6 +46,8 @@
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> `</> WHOAMI </>` <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30">
 
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Computer vision and game development"/></p>
+
 <table>
 <tr>
 <td width="55%">
@@ -82,6 +84,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </tr>
 </table>
 
+<p align="center"><img src="assets/about-life.svg" width="100%" alt="Projects and interests"/></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
@@ -93,6 +97,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" /> `</> TECH STACK </>` <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" />
+
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Languages, vision libraries and development tools"/></p>
 
 <table>
 <tr>
@@ -184,6 +190,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> `</> FEATURED PROJECTS </>` <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30">
+
+<p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/id-dashboard.svg" width="100%" alt="Explore Onslaught on GitHub"/></a></p>
 
 <table>
 <tr>
@@ -495,6 +503,8 @@ class DigitalArchitect {
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" /> `</> LET'S CONNECT </>` <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" />
+
+<p align="center"><img src="assets/connect.svg" width="100%" alt="Open to research and open-source collaboration"/></p>
 
 <p align="center">
   <a href="mailto:amanpatel.2805@gmail.com">
