@@ -1,11 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=3" width="100%"/>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,25:7928CA,50:00D4FF,75:00F7FF,100:00FF88&height=220&section=header&text=SCARCE&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Dig​ital%20Arch​itect%20|%20AI%20Vis​ioneer%20|%20Code%20Craftsman&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,25:7928CA,50:00D4FF,75:00F7FF,100:00FF88&height=220&section=header&text=SCARCE&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Digital%20Architect%20%7C%20AI%20Visioneer%20%7C%20Code%20Craftsman&descAlignY=55&descSize=20" width="100%"/>
 
 <div align="center">
-  
+
   <a href="https://github.com/OG-SCARCE">
     <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Views&color=FF0080&style=for-the-badge" alt="Profile Views"/>
   </a>
@@ -17,7 +15,7 @@
   </a>
   <img src="https://img.shields.io/badge/Focus-AI%20%26%20CV-00FF88?style=for-the-badge" alt="Focus"/>
   <img src="https://img.shields.io/badge/Status-Coding-FFD700?style=for-the-badge" alt="Status"/>
-  
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -27,18 +25,16 @@
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257461-39f1f1f2-6db0-4b0d-9e5a-0e9df1c71a89.gif" width="40">
   <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="40">
   <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="40">
   <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="40">
   <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="40">
-  <img src="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7571-4a78-baec-eed2ec5e073b.gif" width="40">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Comp​uter%20Vis​ion-58A6FF?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Buil​ding-Onsl​aught%20Game-238636?style=flat-square&logo=gamepad&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lear​ning-ML​Ops%20%26%20Edge%20AI-A371F7?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-58A6FF?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Building-Onslaught%20Game-238636?style=flat-square&logo=gamepad&logoColor=white" />
+  <img src="https://img.shields.io/badge/Learning-MLOps%20%26%20Edge%20AI-A371F7?style=flat-square&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-F78166?style=flat-square&logo=handshake&logoColor=white" />
 </p>
 
@@ -48,7 +44,7 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> `</> WHOAMI </>` <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30">​​​
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> `</> WHOAMI </>` <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30">
 
 <table>
 <tr>
@@ -56,20 +52,20 @@
 
 ```yaml
 name: SCARCE
-role: Dig​ital Arch​itect & Innovation Eng​ineer
-location: Dig​ital Universe
-status: Buil​ding 24/7
+role: Digital Architect & Innovation Engineer
+location: Digital Universe
+status: Building 24/7
 
 current_project:
-  name: "Onsl​aught"
-  type: Fa​ce Recog​nition 2D Shooter Game
+  name: "Onslaught"
+  type: Face Recognition 2D Shooter Game
   stack: [Java, OpenCV, JavaFX]
   status: In Development
 
 expertise:
-  - Artif​icial Intell​igence & Machine Lear​ning
-  - Comp​uter Vis​ion & Image Processing
-  - Cybers​ecurity & Ethical Hacking
+  - Artificial Intelligence & Machine Learning
+  - Computer Vision & Image Processing
+  - Cybersecurity & Ethical Hacking
   - Game Development & Graphics
   - Embedded Systems & IoT
 
@@ -90,13 +86,13 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
+    <img alt="Animated contribution snake by Platane" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
   </picture>
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" /> `</> TECH STACK </>` <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" />​​​
+## <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" /> `</> TECH STACK </>` <img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/pacman.svg" height="30" />
 
 <table>
 <tr>
@@ -104,18 +100,18 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript&theme=dark" alt="java, python, cpp, c, javascript" />
 <br>
-<img src="https://skillicons.dev/icons?i=typescript,html,css,matlab,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=typescript,html,css,matlab,bash&theme=dark" alt="typescript, html, css, matlab, bash" />
 
 </td>
 <td align="center" width="50%">
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,react,nextjs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,react,nextjs&theme=dark" alt="opencv, tensorflow, pytorch, react, nextjs" />
 <br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,bootstrap,tailwind&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,bootstrap,tailwind&theme=dark" alt="nodejs, express, spring, bootstrap, tailwind" />
 
 </td>
 </tr>
@@ -124,18 +120,18 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark" alt="git, github, docker, kubernetes, vscode" />
 <br>
-<img src="https://skillicons.dev/icons?i=idea,eclipse,vim,maven,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=idea,eclipse,vim,maven,linux&theme=dark" alt="idea, eclipse, vim, maven, linux" />
 
 </td>
 <td align="center" width="50%">
 
 **Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,redis&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,redis&theme=dark" alt="mysql, mongodb, postgresql, firebase, redis" />
 <br>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,nginx,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,nginx,figma&theme=dark" alt="aws, azure, gcp, nginx, figma" />
 
 </td>
 </tr>
@@ -150,13 +146,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30"> `</> GITHUB ANALYTICS </>` <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30">​​​
-
-<!-- <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=OG-SCARCE&show_icons=true&count_private=true&hide_border=true&title_color=00D4FF&icon_color=FF0080&text_color=c9d1d9&bg_color=0d1117&border_radius=10" alt="GITHUB STATS"/>
-  
-  <img width="32%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OG-SCARCE&layout=compact&hide_border=true&title_color=00D4FF&text_color=c9d1d9&bg_color=0d1117&langs_count=8&border_radius=10" alt="TOP LANGUAGES"/>
-</p> -->
+## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30"> `</> GITHUB ANALYTICS </>` <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30">
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400">
@@ -165,7 +155,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <br>
 
 <p align="center">
-  <img width="800" height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=OG-SCARCE&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=161B22&ring=58A6FF&fire=F78166&currStreakNum=8B949E&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="Streak Stats"/>
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=OG-SCARCE&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=161B22&ring=58A6FF&fire=F78166&currStreakNum=8B949E&sideNums=8B949E&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="Streak Stats"/>
 </p>
 
 <div align="center">
@@ -178,7 +168,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=OG-SCARCE&bg_color=0d1117&color=00D4FF&line=FF0080&point=FFD700&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=7928CA" width="98%" alt="Activity Graph"/>
 </p>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30"> `</> ACHIEVEMENT </>` <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30">​​​
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30"> `</> ACHIEVEMENT </>` <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Commits-Active_Coder-FF0080?style=for-the-badge&logo=git&logoColor=white" alt="Commits"/>
@@ -193,7 +183,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> `</> FEATURED PROJECTS </>` <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30">​​​
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> `</> FEATURED PROJECTS </>` <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30">
 
 <table>
 <tr>
@@ -201,18 +191,21 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <h3>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="24"/>
-  Fa​ce Recog​nition Login
+  <a href="https://github.com/OG-SCARCE/ONSLAUGHT">Face Recognition Login</a>
 </h3>
 
-<p><em>Real-time security authentication using intelligent face detection</em></p>
+<p><em>Register a face with a webcam and compare it with a new capture at sign-in.</em></p>
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-27338e?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=openjdk&logoColor=white"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/itsZed0/itsZed0/main/assets/code.gif" width="100"/>
+<details>
+<summary>Explore the Java source</summary>
+<p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceRegistration.java">Registration</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceLogin.java">Login</a></p>
+</details>
 
 </td>
 
@@ -220,7 +213,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <h3>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="24"/>
-  Sm​art Ro​ad Studs
+  <a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE">Smart Road Studs</a>
 </h3>
 
 <p><em>Solar-powered IoT system with AQI sensing & vehicle speed detection</em></p>
@@ -231,8 +224,6 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Aniket965/Aniket965/master/terminal.gif" width="100"/>
-
 </td>
 </tr>
 
@@ -241,16 +232,21 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <h3>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="24"/>
-  Onsl​aught Game
+  <a href="https://github.com/OG-SCARCE/ONSLAUGHT">Onslaught Game</a>
 </h3>
 
-<p><em>2D shooter powered by real-time face recognition & CV input</em></p>
+<p><em>A top-down Java shooter with alien waves and sprite-based animation.</em></p>
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-27338e?style=flat-square&logo=opencv&logoColor=white"/>
   <img src="https://img.shields.io/badge/GameDev-FF6B6B?style=flat-square&logo=unity&logoColor=white"/>
 </p>
+
+<details>
+<summary>Explore the Java source</summary>
+<p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/GameBoard.java">Game board</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/EnemyGenerator.java">Enemy spawns</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/SpriteSheetLoader.java">Sprites</a></p>
+</details>
 
 </td>
 
@@ -271,11 +267,23 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎓 <a href="https://github.com/OG-SCARCE/CAMPUS-SYNC">CampusSync</a></h3>
+<p><em>Students, faculty and administrators manage college records through separate dashboards.</em></p>
+<code>Java Servlets</code> <code>JSP</code> <code>MySQL</code>
+</td>
+<td width="50%" valign="top">
+<h3>🏆 <a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM">Esports Tournament Manager</a></h3>
+<p><em>Register teams, generate brackets and update scores as matches finish.</em></p>
+<code>Python</code> <code>Web app</code>
+</td>
+</tr>
 </table>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="45"> `</> SKILLS LEVELS </>` <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="45">​​​
+## <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="45"> `</> SKILLS LEVELS </>` <img src="https://media.giphy.com/media/jSKBmKkvo2dPQQtsR1/giphy.gif" width="45">
 
 <table>
 <tr>
@@ -283,8 +291,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 | Skill | Level |
 |:---|:---:|
-| Artif​icial Intell​igence | ![95%](https://geps.dev/progress/95?successColor=FF0080) |
-| Comp​uter Vis​ion | ![95%](https://geps.dev/progress/95?successColor=7928CA) |
+| Artificial Intelligence | ![95%](https://geps.dev/progress/95?successColor=FF0080) |
+| Computer Vision | ![95%](https://geps.dev/progress/95?successColor=7928CA) |
 | Java Development | ![90%](https://geps.dev/progress/90?successColor=00D4FF) |
 | Python Programming | ![90%](https://geps.dev/progress/90?successColor=00FF88) |
 
@@ -293,7 +301,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 | Skill | Level |
 |:---|:---:|
-| Cybers​ecurity | ![85%](https://geps.dev/progress/85?successColor=FFD700) |
+| Cybersecurity | ![85%](https://geps.dev/progress/85?successColor=FFD700) |
 | Game Development | ![80%](https://geps.dev/progress/80?successColor=FF6B6B) |
 | IoT & Embedded | ![85%](https://geps.dev/progress/85?successColor=00CED1) |
 | Web Development | ![80%](https://geps.dev/progress/80?successColor=9370DB) |
@@ -312,7 +320,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 📅 `</> CONTRIBUTION CALENDAR </>` 📅​​​
+## 📅 `</> CONTRIBUTION CALENDAR </>` 📅
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OG-SCARCE&theme=radical" width="98%" alt="Profile Details"/>
@@ -326,18 +334,18 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OG-SCARCE&theme=radical" width="49%" alt="Stats"/>
-  <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OG-SCARCE&layout=compact&hide_border=true&title_color=FF0080&text_color=c9d1d9&bg_color=0d1117&langs_count=10&border_radius=10" width="49%" alt="Top Languages"/> -->
+
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 🎯 `</> SKILL RADAR </>` 🎯​​​
+## 🎯 `</> SKILL RADAR </>` 🎯
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-### 🧠 AI & Machine Lear​ning​​​
+### 🧠 AI & Machine Learning
 
 <img src="https://img.shields.io/badge/TensorFlow-95%25-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-90%25-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
@@ -349,7 +357,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </td>
 <td width="50%" align="center">
 
-### 💻 Programming Languages​​​
+### 💻 Programming Languages
 
 <img src="https://img.shields.io/badge/Java-95%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -363,7 +371,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <tr>
 <td width="50%" align="center">
 
-### 🔧 DevOps & Tools​​​
+### 🔧 DevOps & Tools
 
 <img src="https://img.shields.io/badge/Docker-90%25-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kubernetes-75%25-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
@@ -375,7 +383,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </td>
 <td width="50%" align="center">
 
-### 🛡️ Security & Networking​​​
+### 🛡️ Security & Networking
 
 <img src="https://img.shields.io/badge/Pen_Testing-90%25-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 <img src="https://img.shields.io/badge/Cryptography-80%25-FF0080?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
@@ -398,12 +406,14 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 📡 `</> LIVE STATUS </>` 📡​​​
+## 📡 `</> LIVE STATUS </>` 📡
+
+<sub>Personal status board · Badges and progress estimates are updated manually.</sub>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🟢_STATUS-ONLINE-00FF00?style=for-the-badge&labelColor=0d1117" alt="Online"/>
-  <img src="https://img.shields.io/badge/🔴_LIVE-CODING_NOW-FF0000?style=for-the-badge&labelColor=0d1117" alt="Live"/>
-  <img src="https://img.shields.io/badge/⚡_ENERGY-MAXIMUM-FFD700?style=for-the-badge&labelColor=0d1117" alt="Energy"/>
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_STATUS-ONLINE-00FF00?style=for-the-badge&labelColor=0d1117" alt="Online"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%B4_LIVE-CODING_NOW-FF0000?style=for-the-badge&labelColor=0d1117" alt="Live"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_ENERGY-MAXIMUM-FFD700?style=for-the-badge&labelColor=0d1117" alt="Energy"/>
 </p>
 
 <p align="center">
@@ -415,27 +425,27 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <td align="center" width="33%">
 
 <br>
-<b> Curr​ently Buil​ding</b><br>
-<i>ONSLAUGHT Game Eng​ine</i><br><br>
-<img src="https://img.shields.io/badge/█████████░-90%25-00FF00?style=for-the-badge" alt="90%"/>
+<b> Currently Building</b><br>
+<i>ONSLAUGHT Game Engine</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-90%25-00FF00?style=for-the-badge" alt="90%"/>
 <br>
 
 </td>
 <td align="center" width="33%">
 
 <br>
-<b> Curr​ently Lear​ning</b><br>
-<i>Edge AI & ML​Ops Pipe​line</i><br><br>
-<img src="https://img.shields.io/badge/██████░░░░-60%25-00D4FF?style=for-the-badge" alt="60%"/>
+<b> Currently Learning</b><br>
+<i>Edge AI & MLOps Pipeline</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91-60%25-00D4FF?style=for-the-badge" alt="60%"/>
 <br>
 
 </td>
 <td align="center" width="33%">
 
 <br>
-<b> Curr​ently Expl​oring</b><br>
-<i>Qua​ntum ML & Neu​ral Archs</i><br><br>
-<img src="https://img.shields.io/badge/████░░░░░░-40%25-7928CA?style=for-the-badge" alt="40%"/>
+<b> Currently Exploring</b><br>
+<i>Quantum ML & Neural Archs</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-40%25-7928CA?style=for-the-badge" alt="40%"/>
 <br>
 
 </td>
@@ -450,19 +460,18 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## <img src="https://github.githubassets.com/images/icons/emoji/key.png" width="24" /> `</> CODE PHILOSOPHY </>` <img src="https://github.githubassets.com/images/icons/emoji/key.png" width="24" />​​​
+## <img src="https://github.githubassets.com/images/icons/emoji/key.png" width="24" /> `</> CODE PHILOSOPHY </>` <img src="https://github.githubassets.com/images/icons/emoji/key.png" width="24" />
 
- 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=false" alt="Random Quote"/>
 </p>
 
 ```javascript
-cl​ass Dig​italArch​itect {
-    co​nstructor() {
-        th​is.na​me = "SCARCE";
-        th​is.fu​el = ["Coffee", "Algorithms", "Passion"];
-        th​is.sk​ills = {
+class DigitalArchitect {
+    constructor() {
+        this.name = "SCARCE";
+        this.fuel = ["Coffee", "Algorithms", "Passion"];
+        this.skills = {
             languages: ["Java", "Python", "C++", "JavaScript"],
             ai_ml: ["TensorFlow", "PyTorch", "OpenCV"],
             tools: ["Docker", "Git", "Linux", "AWS"]
@@ -470,24 +479,22 @@ cl​ass Dig​italArch​itect {
     }
 
     dailyRoutine() {
-        wh​ile (alive) {
-            th​is.drinkCoffee();
-            th​is.writeCode();
-            th​is.innovate();
+        while (alive) {
+            this.drinkCoffee();
+            this.writeCode();
+            this.innovate();
         }
     }
 
     ultimateGoal() {
-        re​turn "Build technology that changes the world!";
+        return "Build technology that changes the world!";
     }
 }
 ```
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
- ## <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" /> `</> LET'S CONNECT </>` <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" />​​​
-
- <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468f5596.gif" width="200">
+## <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" /> `</> LET'S CONNECT </>` <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" width="24" />
 
 <p align="center">
   <a href="mailto:amanpatel.2805@gmail.com">
@@ -499,17 +506,11 @@ cl​ass Dig​italArch​itect {
   <a href="https://github.com/OG-SCARCE">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://twitter.com/">
-    <img src="https://img.shields.io/badge/Twitter-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
-  </a>
-  <a href="https://discord.gg/">
-    <img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/>
-  </a>
 </p>
 
 <p align="center">
   <sub>
-    <b>Open to:</b> Rese​arch collaborations • Open-source contributions • Technical consulting • Interesting problems
+    <b>Open to:</b> Research collaborations • Open-source contributions • Technical consulting • Interesting problems
   </sub>
 </p>
 
@@ -529,21 +530,19 @@ cl​ass Dig​italArch​itect {
   <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="70">
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212741494-65acb8fb-bc3b-459f-9ef7-8c8b3d6ded4e.gif" width="350">
+## ⚡ SCARCE VIBES
 
-## ⚡ SCARCE VIBES ​​​
+<p align="center"> <img src="https://raw.githubusercontent.com/OG-SCARCE/OG-SCARCE/main/assets/gg.gif" alt="Animated Tech Graphic" width="400"/> </p>
 
-<p align="center"> <img src="https://raw.githubusercontent.com/OG-SCARCE/OG-SCARCE/main/assets/gg.gif" alt="Animated Tech Graphic" width="400px"/> </p> 
+## 🧬 QUOTE I LIVE BY
 
-## 🧬 QUOTE I LIVE BY​​​
+> “The future belongs to those who build it.” — Someone you might know !
 
-  > “The future belongs to those who build it.” — Someone you might know !
-  
- <div align="center"> 
+ <div align="center">
    <table>
      <tr>
        <td>
-   ☕ Fueled by caffeine, algorithms &amp; chaos.<br>  
+   ☕ Fueled by caffeine, algorithms &amp; chaos.<br>
    🔥 Let's create something extraordinary.
          </td>
      </tr>
@@ -561,5 +560,3 @@ cl​ass Dig​italArch​itect {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,25:7928CA,50:00D4FF,75:00FF88,100:FFD700&height=150&section=footer&text=KEEP%20BUILDING%20THE%20FUTURE!&fontSize=40&fontColor=FFFFFF&animation=twinkling&fontAlignY=80" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=3" width="100%"/>
-
-<div align="center">
