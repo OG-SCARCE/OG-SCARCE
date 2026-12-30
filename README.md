@@ -1,22 +1,52 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Computer vision and game development"/></p>
+<img src="assets/line.svg" width="100%" alt=""/>
+
+<img src="assets/banner.svg" width="100%" alt="SCARCE · Cybersecurity, AI and game development"/>
 
 <div align="center">
 
   <a href="https://github.com/OG-SCARCE">
-    <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Views&color=1854AE&style=flat-square" alt="Profile Views"/>
+    <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Views&color=2574BF&style=flat-square" alt="Profile Views"/>
   </a>
   <a href="https://github.com/OG-SCARCE?tab=followers">
-    <img src="https://img.shields.io/github/followers/OG-SCARCE?label=Followers&style=flat-square&color=1854AE&logo=github" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/OG-SCARCE?label=Followers&style=flat-square&color=2574BF&logo=github" alt="Followers"/>
   </a>
   <a href="https://github.com/OG-SCARCE?tab=repositories">
-    <img src="https://img.shields.io/github/stars/OG-SCARCE?label=Stars&style=flat-square&color=1854AE&logo=github" alt="Stars"/>
+    <img src="https://img.shields.io/github/stars/OG-SCARCE?label=Stars&style=flat-square&color=2574BF&logo=github" alt="Stars"/>
   </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20CV-114989?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Status-Coding-114989?style=flat-square" alt="Status"/>
+
 </div>
 
-<p align="center"><img src="assets/about-life.svg" width="100%" alt="I build webcam logins, Java games and student web apps. I’m exploring game design, embedded AI and MLOps."/></p>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<details>
-<summary><strong>About me &amp; current work</strong></summary>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=600&color=5EEAFF&center=true&vCenter=true&width=900&lines=%E2%96%B6+FUTURISTIC+ENGINEER;%E2%96%B6+AI+%7C+ML+EXPLORER;%E2%96%B6+CYBERSECURITY;%E2%96%B6+AUTOMATION+ARCHITECT"/>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="40">
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="40">
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="40">
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="40">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-114989?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Building-Onslaught%20Game-114989?style=flat-square&logo=gamepad&logoColor=white" />
+  <img src="https://img.shields.io/badge/Learning-MLOps%20%26%20Edge%20AI-114989?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-114989?style=flat-square&logo=handshake&logoColor=white" />
+</p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
+</div>
+
+<img src="assets/line.svg" width="100%" alt=""/>
+
+## <img src="assets/section-01.svg" width="100%" alt="WHOAMI"/>
+
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Computer vision and game development"/></p>
 
 <table>
 <tr>
@@ -54,63 +84,21 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-174994?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Building-Onslaught%20Game-174994?style=flat-square&logo=gamepad&logoColor=white" />
-  <img src="https://img.shields.io/badge/Learning-MLOps%20%26%20Edge%20AI-174994?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-174994?style=flat-square&logo=handshake&logoColor=white" />
-</p>
-
-<sub>Personal status board · Badges and progress estimates are updated manually.</sub>
+<p align="center"><img src="assets/about-life.svg" width="100%" alt="Projects and interests"/></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_STATUS-ONLINE-174994?style=flat-square&labelColor=101F38" alt="Online"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%B4_LIVE-CODING_NOW-174994?style=flat-square&labelColor=101F38" alt="Live"/>
-  <img src="https://img.shields.io/badge/%E2%9A%A1_ENERGY-MAXIMUM-174994?style=flat-square&labelColor=101F38" alt="Energy"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="Animated contribution snake by Platane" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=1854AE&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Status%3A+OPERATIONAL+%E2%9C%93;%5BSYSTEM%5D+Current+Project%3A+Onslaught+Game+%F0%9F%8E%AE;%5BSYSTEM%5D+Coffee+Level%3A+CRITICAL+%E2%98%95;%5BSYSTEM%5D+Bug+Count%3A+Decreasing...+%F0%9F%90%9B;%5BSYSTEM%5D+Commit+Streak%3A+ACTIVE+%F0%9F%94%A5;%5BSYSTEM%5D+Learning%3A+Edge+AI+%26+MLOps+%F0%9F%A7%A0;%5BSYSTEM%5D+Mood%3A+Building+the+Future+%F0%9F%9A%80" alt="System Status"/>
-</p>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Building</b><br>
-<i>ONSLAUGHT Game Engine</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-90%25-174994?style=flat-square" alt="90%"/>
-<br>
-
-</td>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Learning</b><br>
-<i>Edge AI & MLOps Pipeline</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91-60%25-174994?style=flat-square" alt="60%"/>
-<br>
-
-</td>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Exploring</b><br>
-<i>Quantum ML & Neural Archs</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-40%25-174994?style=flat-square" alt="40%"/>
-<br>
-
-</td>
-</tr>
-</table>
-
-</details>
+## <img src="assets/section-02.svg" width="100%" alt="TECH STACK"/>
 
 <p align="center"><img src="assets/stack.svg" width="100%" alt="Languages, vision libraries and development tools"/></p>
-
-<details>
-<summary><strong>Full tech stack</strong></summary>
 
 <table>
 <tr>
@@ -155,246 +143,123 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </tr>
 </table>
 
-</details>
-
-<details>
-<summary><strong>Skill levels &amp; radar</strong></summary>
-
-<table>
-<tr>
-<td width="50%">
-
-| Skill | Level |
-|:---|:---:|
-| Artificial Intelligence | ![95%](https://geps.dev/progress/95?successColor=398BFF) |
-| Computer Vision | ![95%](https://geps.dev/progress/95?successColor=398BFF) |
-| Java Development | ![90%](https://geps.dev/progress/90?successColor=398BFF) |
-| Python Programming | ![90%](https://geps.dev/progress/90?successColor=398BFF) |
-
-</td>
-<td width="50%">
-
-| Skill | Level |
-|:---|:---:|
-| Cybersecurity | ![85%](https://geps.dev/progress/85?successColor=398BFF) |
-| Game Development | ![80%](https://geps.dev/progress/80?successColor=398BFF) |
-| IoT & Embedded | ![85%](https://geps.dev/progress/85?successColor=398BFF) |
-| Web Development | ![80%](https://geps.dev/progress/80?successColor=398BFF) |
-
-</td>
-</tr>
-</table>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Specialty-Real--time%20CV%20Systems-174994?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Approach-Performance--First-174994?style=flat-square&logo=speedtest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mindset-Ship%20%26%20Iterate-174994?style=flat-square&logo=rocket&logoColor=white" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80">
+  <img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="80">
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="80">
+  <img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="80">
 </p>
 
-<table>
-<tr>
-<td width="50%" align="center">
+<img src="assets/line.svg" width="100%" alt=""/>
 
-### 🧠 AI & Machine Learning
+## <img src="assets/activity.svg" width="100%" alt="GITHUB ANALYTICS"/>
 
-<img src="https://img.shields.io/badge/TensorFlow-95%25-174994?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-90%25-174994?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-95%25-174994?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-80%25-174994?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-75%25-174994?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/ONNX-65%25-174994?style=flat-square&logo=onnx&logoColor=white"/>
+<div align="center">
+<img src="assets/line.svg" width="100%" alt=""/>
+</div>
 
-</td>
-<td width="50%" align="center">
-
-### 💻 Programming Languages
-
-<img src="https://img.shields.io/badge/Java-95%25-174994?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-95%25-174994?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-90%25-174994?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-80%25-174994?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-75%25-174994?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-85%25-174994?style=flat-square&logo=gnubash&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🔧 DevOps & Tools
-
-<img src="https://img.shields.io/badge/Docker-90%25-174994?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-75%25-174994?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-95%25-174994?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-90%25-174994?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/CI%2FCD-80%25-174994?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-75%25-174994?style=flat-square&logo=amazonaws&logoColor=white"/>
-
-</td>
-<td width="50%" align="center">
-
-### 🛡️ Security & Networking
-
-<img src="https://img.shields.io/badge/Pen_Testing-90%25-174994?style=flat-square&logo=hackthebox&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cryptography-80%25-174994?style=flat-square&logo=letsencrypt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Network_Sec-95%25-174994?style=flat-square&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Reverse_Eng-75%25-174994?style=flat-square&logo=reverbnation&logoColor=white"/>
-<img src="https://img.shields.io/badge/OSINT-85%25-174994?style=flat-square&logo=osano&logoColor=white"/>
-<img src="https://img.shields.io/badge/Forensics-75%25-174994?style=flat-square&logo=scrutinizerci&logoColor=black"/>
-
-</td>
-</tr>
-</table>
+<br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Expert-174994?style=flat-square&logo=tensorflow&logoColor=white&labelColor=101F38"/>
-  <img src="https://img.shields.io/badge/CV-Master-174994?style=flat-square&logo=opencv&logoColor=white&labelColor=101F38"/>
-  <img src="https://img.shields.io/badge/Security-Advanced-174994?style=flat-square&logo=hackthebox&logoColor=white&labelColor=101F38"/>
-  <img src="https://img.shields.io/badge/DevOps-Pro-174994?style=flat-square&logo=docker&logoColor=white&labelColor=101F38"/>
-  <img src="https://img.shields.io/badge/GameDev-Enthusiast-174994?style=flat-square&logo=unity&logoColor=white&labelColor=101F38"/>
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=OG-SCARCE&theme=github-dark-blue&hide_border=true&background=030810&stroke=161B22&ring=58A6FF&fire=55DEEA&currStreakNum=C2D6F2&sideNums=C2D6F2&currStreakLabel=58A6FF&sideLabels=C2D6F2&dates=C2D6F2" alt="Streak Stats"/>
 </p>
 
-</details>
+<div align="center">
+<img src="assets/line.svg" width="100%" alt=""/>
+</div>
+
+<br>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OG-SCARCE&bg_color=030810&color=99CEFF&line=398BFF&point=5AE5EE&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=12468A" width="98%" alt="Activity Graph"/>
+</p>
+
+## <img src="assets/section-04.svg" width="100%" alt="ACHIEVEMENTS"/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Commits-Active_Coder-114989?style=flat-square&logo=git&logoColor=white" alt="Commits"/>
+  <img src="https://img.shields.io/badge/Stars-Rising_Star-114989?style=flat-square&logo=github&logoColor=white" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Streak-On_Fire-114989?style=flat-square&logo=github&logoColor=white" alt="Streak"/>
+  <img src="https://img.shields.io/badge/Repos-Creator-114989?style=flat-square&logo=github&logoColor=white" alt="Repos"/>
+  <img src="https://img.shields.io/badge/PRs-Collaborator-114989?style=flat-square&logo=github&logoColor=white" alt="PRs"/>
+  <img src="https://img.shields.io/badge/Issues-Bug_Hunter-114989?style=flat-square&logo=github&logoColor=white" alt="Issues"/>
+  <img src="https://img.shields.io/badge/Packages-Publisher-114989?style=flat-square&logo=github&logoColor=white" alt="Packages"/>
+  <img src="https://img.shields.io/badge/Followers-Influencer-114989?style=flat-square&logo=github&logoColor=white" alt="Followers"/>
+</p>
+
+<img src="assets/line.svg" width="100%" alt=""/>
+
+## <img src="assets/section-05.svg" width="100%" alt="FEATURED PROJECTS"/>
 
 <p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/id-dashboard.svg" width="100%" alt="Explore Onslaught on GitHub"/></a></p>
 
-<p align="center">
-<a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE"><img src="assets/road.svg" width="49%" alt="Smart Road Studs — Solar-powered sensors for air quality and vehicle speed."/></a> <a href="https://github.com/OG-SCARCE/CAMPUS-SYNC"><img src="assets/campus.svg" width="49%" alt="CampusSync — College records for students, faculty and administrators."/></a></p>
-
-<p align="center">
-<a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM"><img src="assets/esports.svg" width="49%" alt="Esports Manager — Team registration, brackets and live match scores."/></a> <img src="assets/labs.svg" width="49%" alt="AI Labs — Experiments in image processing and computer vision."/>
-</p>
-
-<details>
-<summary><strong>Project details &amp; source code</strong></summary>
-
 <table>
+
 <tr>
-<td width="50%" valign="top">
-
-<h3>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="24"/>
-  <a href="https://github.com/OG-SCARCE/ONSLAUGHT">Face Recognition Login</a>
-</h3>
-
-<p><em>Register a face with a webcam and compare it with a new capture at sign-in.</em></p>
-
-<p>
-  <img src="https://img.shields.io/badge/Java-174994?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-174994?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaFX-174994?style=flat-square&logo=openjdk&logoColor=white"/>
-</p>
-
-<details>
-<summary>Explore the Java source</summary>
+<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/login.svg" width="100%" alt="Face Recognition Login"/></a>
 <p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceRegistration.java">Registration</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceLogin.java">Login</a></p>
-</details>
-
 </td>
-
-<td width="50%" valign="top">
-
-<h3>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="24"/>
-  <a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE">Smart Road Studs</a>
-</h3>
-
-<p><em>Solar-powered IoT system with AQI sensing & vehicle speed detection</em></p>
-
-<p>
-  <img src="https://img.shields.io/badge/IoT-174994?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-174994?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-174994?style=flat-square&logo=c&logoColor=white"/>
-</p>
-
+<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE"><img src="assets/road.svg" width="100%" alt="Smart Road Studs"/></a>
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
-
-<h3>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="24"/>
-  <a href="https://github.com/OG-SCARCE/ONSLAUGHT">Onslaught Game</a>
-</h3>
-
-<p><em>A top-down Java shooter with alien waves and sprite-based animation.</em></p>
-
-<p>
-  <img src="https://img.shields.io/badge/Java-174994?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-174994?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GameDev-174994?style=flat-square&logo=unity&logoColor=white"/>
-</p>
-
-<details>
-<summary>Explore the Java source</summary>
+<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/game.svg" width="100%" alt="Onslaught Game"/></a>
 <p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/GameBoard.java">Game board</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/EnemyGenerator.java">Enemy spawns</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/SpriteSheetLoader.java">Sprites</a></p>
-</details>
-
 </td>
-
-<td width="50%" valign="top">
-
-<h3>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="24"/>
-  AI Labs
-</h3>
-
-<p><em>Experimental deep learning pipelines for image processing & CV</em></p>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-174994?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-174994?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-174994?style=flat-square&logo=pytorch&logoColor=white"/>
-</p>
-
+<td width="50%" valign="top"><img src="assets/labs.svg" width="100%" alt="AI Labs"/>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<h3>🎓 <a href="https://github.com/OG-SCARCE/CAMPUS-SYNC">CampusSync</a></h3>
-<p><em>Students, faculty and administrators manage college records through separate dashboards.</em></p>
-<code>Java Servlets</code> <code>JSP</code> <code>MySQL</code>
+<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/CAMPUS-SYNC"><img src="assets/campus.svg" width="100%" alt="CampusSync"/></a>
 </td>
-<td width="50%" valign="top">
-<h3>🏆 <a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM">Esports Tournament Manager</a></h3>
-<p><em>Register teams, generate brackets and update scores as matches finish.</em></p>
-<code>Python</code> <code>Web app</code>
+<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM"><img src="assets/esports.svg" width="100%" alt="Esports Tournament Manager"/></a>
 </td>
 </tr>
 </table>
 
-</details>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<img src="assets/activity.svg" width="100%" alt="GitHub activity"/>
+## <img src="assets/section-06.svg" width="100%" alt="SKILL LEVELS"/>
+
+<table>
+<tr>
+<td width="50%">
+
+| Skill | Level |
+|:---|:---:|
+| Artificial Intelligence | ![95%](https://geps.dev/progress/95?successColor=2574BF) |
+| Computer Vision | ![95%](https://geps.dev/progress/95?successColor=2574BF) |
+| Java Development | ![90%](https://geps.dev/progress/90?successColor=2574BF) |
+| Python Programming | ![90%](https://geps.dev/progress/90?successColor=2574BF) |
+
+</td>
+<td width="50%">
+
+| Skill | Level |
+|:---|:---:|
+| Cybersecurity | ![85%](https://geps.dev/progress/85?successColor=2574BF) |
+| Game Development | ![80%](https://geps.dev/progress/80?successColor=2574BF) |
+| IoT & Embedded | ![85%](https://geps.dev/progress/85?successColor=2574BF) |
+| Web Development | ![80%](https://geps.dev/progress/80?successColor=2574BF) |
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/OG-SCARCE/OG-SCARCE?label=Last%20Active&style=flat-square&color=1854AE&logo=github&logoColor=white&labelColor=101F38" alt="Last Active"/>
-  <img src="https://img.shields.io/github/commit-activity/w/OG-SCARCE/OG-SCARCE?label=Weekly%20Commits&style=flat-square&color=1854AE&logo=git&logoColor=white&labelColor=101F38" alt="Weekly Commits"/>
-  <img src="https://img.shields.io/github/repo-size/OG-SCARCE/OG-SCARCE?label=Profile%20Size&style=flat-square&color=1854AE&logo=github&logoColor=white&labelColor=101F38" alt="Repo Size"/>
+  <img src="https://img.shields.io/badge/Specialty-Real--time%20CV%20Systems-114989?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Approach-Performance--First-114989?style=flat-square&logo=speedtest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mindset-Ship%20%26%20Iterate-114989?style=flat-square&logo=rocket&logoColor=white" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=OG-SCARCE&theme=github-dark-blue&hide_border=true&background=070B16&stroke=161B22&ring=58A6FF&fire=55DEEA&currStreakNum=C2D6F2&sideNums=C2D6F2&currStreakLabel=58A6FF&sideLabels=C2D6F2&dates=C2D6F2" alt="Streak Stats"/>
-</p>
+<img src="assets/line.svg" width="100%" alt=""/>
+
+<img src="assets/line.svg" width="100%" alt=""/>
+
+## <img src="assets/section-07.svg" width="100%" alt="CONTRIBUTION CALENDAR"/>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OG-SCARCE&bg_color=070B16&color=9DCBFF&line=398BFF&point=5AE5EE&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=1854AE" width="100%" alt="Activity Graph"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="Animated contribution snake by Platane" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</p>
-
-<details>
-<summary><strong>Calendar &amp; language stats</strong></summary>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OG-SCARCE&theme=github_dark" width="100%" alt="Profile Details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OG-SCARCE&theme=github_dark" width="98%" alt="Profile Details"/>
 </p>
 
 <p align="center">
@@ -408,26 +273,130 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 </p>
 
-</details>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<details>
-<summary><strong>Achievements</strong></summary>
+## <img src="assets/section-08.svg" width="100%" alt="SKILL RADAR"/>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🧠 AI & Machine Learning
+
+<img src="https://img.shields.io/badge/TensorFlow-95%25-114989?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-90%25-114989?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-95%25-114989?style=flat-square&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-80%25-114989?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-75%25-114989?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/ONNX-65%25-114989?style=flat-square&logo=onnx&logoColor=white"/>
+
+</td>
+<td width="50%" align="center">
+
+### 💻 Programming Languages
+
+<img src="https://img.shields.io/badge/Java-95%25-114989?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-95%25-114989?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-90%25-114989?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-80%25-114989?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-75%25-114989?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-85%25-114989?style=flat-square&logo=gnubash&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🔧 DevOps & Tools
+
+<img src="https://img.shields.io/badge/Docker-90%25-114989?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-75%25-114989?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-95%25-114989?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-90%25-114989?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/CI%2FCD-80%25-114989?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-75%25-114989?style=flat-square&logo=amazonaws&logoColor=white"/>
+
+</td>
+<td width="50%" align="center">
+
+### 🛡️ Security & Networking
+
+<img src="https://img.shields.io/badge/Pen_Testing-90%25-114989?style=flat-square&logo=hackthebox&logoColor=black"/>
+<img src="https://img.shields.io/badge/Cryptography-80%25-114989?style=flat-square&logo=letsencrypt&logoColor=white"/>
+<img src="https://img.shields.io/badge/Network_Sec-95%25-114989?style=flat-square&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Reverse_Eng-75%25-114989?style=flat-square&logo=reverbnation&logoColor=white"/>
+<img src="https://img.shields.io/badge/OSINT-85%25-114989?style=flat-square&logo=osano&logoColor=white"/>
+<img src="https://img.shields.io/badge/Forensics-75%25-114989?style=flat-square&logo=scrutinizerci&logoColor=black"/>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Commits-Active_Coder-174994?style=flat-square&logo=git&logoColor=white" alt="Commits"/>
-  <img src="https://img.shields.io/badge/Stars-Rising_Star-174994?style=flat-square&logo=github&logoColor=white" alt="Stars"/>
-  <img src="https://img.shields.io/badge/Streak-On_Fire-174994?style=flat-square&logo=github&logoColor=white" alt="Streak"/>
-  <img src="https://img.shields.io/badge/Repos-Creator-174994?style=flat-square&logo=github&logoColor=white" alt="Repos"/>
-  <img src="https://img.shields.io/badge/PRs-Collaborator-174994?style=flat-square&logo=github&logoColor=white" alt="PRs"/>
-  <img src="https://img.shields.io/badge/Issues-Bug_Hunter-174994?style=flat-square&logo=github&logoColor=white" alt="Issues"/>
-  <img src="https://img.shields.io/badge/Packages-Publisher-174994?style=flat-square&logo=github&logoColor=white" alt="Packages"/>
-  <img src="https://img.shields.io/badge/Followers-Influencer-174994?style=flat-square&logo=github&logoColor=white" alt="Followers"/>
+  <img src="https://img.shields.io/badge/AI-Expert-114989?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/CV-Master-114989?style=flat-square&logo=opencv&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/Security-Advanced-114989?style=flat-square&logo=hackthebox&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/DevOps-Pro-114989?style=flat-square&logo=docker&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/GameDev-Enthusiast-114989?style=flat-square&logo=unity&logoColor=white&labelColor=0B1C2A"/>
 </p>
 
-</details>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<details>
-<summary><strong>Code philosophy &amp; daily quote</strong></summary>
+## <img src="assets/section-09.svg" width="100%" alt="LIVE STATUS"/>
+
+<sub>Personal status board · Badges and progress estimates are updated manually.</sub>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_STATUS-ONLINE-114989?style=flat-square&labelColor=0B1C2A" alt="Online"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%B4_LIVE-CODING_NOW-114989?style=flat-square&labelColor=0B1C2A" alt="Live"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_ENERGY-MAXIMUM-114989?style=flat-square&labelColor=0B1C2A" alt="Energy"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Status%3A+OPERATIONAL+%E2%9C%93;%5BSYSTEM%5D+Current+Project%3A+Onslaught+Game+%F0%9F%8E%AE;%5BSYSTEM%5D+Coffee+Level%3A+CRITICAL+%E2%98%95;%5BSYSTEM%5D+Bug+Count%3A+Decreasing...+%F0%9F%90%9B;%5BSYSTEM%5D+Commit+Streak%3A+ACTIVE+%F0%9F%94%A5;%5BSYSTEM%5D+Learning%3A+Edge+AI+%26+MLOps+%F0%9F%A7%A0;%5BSYSTEM%5D+Mood%3A+Building+the+Future+%F0%9F%9A%80" alt="System Status"/>
+</p>
+
+<table width="100%">
+<tr>
+<td align="center" width="33%">
+
+<br>
+<b> Currently Building</b><br>
+<i>ONSLAUGHT Game Engine</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-90%25-114989?style=flat-square" alt="90%"/>
+<br>
+
+</td>
+<td align="center" width="33%">
+
+<br>
+<b> Currently Learning</b><br>
+<i>Edge AI & MLOps Pipeline</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91-60%25-114989?style=flat-square" alt="60%"/>
+<br>
+
+</td>
+<td align="center" width="33%">
+
+<br>
+<b> Currently Exploring</b><br>
+<i>Quantum ML & Neural Archs</i><br><br>
+<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-40%25-114989?style=flat-square" alt="40%"/>
+<br>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/OG-SCARCE/OG-SCARCE?label=Last%20Active&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Last Active"/>
+  <img src="https://img.shields.io/github/commit-activity/w/OG-SCARCE/OG-SCARCE?label=Weekly%20Commits&style=flat-square&color=2574BF&logo=git&logoColor=white&labelColor=0B1C2A" alt="Weekly Commits"/>
+  <img src="https://img.shields.io/github/repo-size/OG-SCARCE/OG-SCARCE?label=Profile%20Size&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Repo Size"/>
+</p>
+
+<img src="assets/line.svg" width="100%" alt=""/>
+
+## <img src="assets/section-10.svg" width="100%" alt="CODE PHILOSOPHY"/>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Random Quote"/>
@@ -459,43 +428,30 @@ class DigitalArchitect {
 }
 ```
 
-</details>
+<img src="assets/line.svg" width="100%" alt=""/>
 
-<details>
-<summary><strong>SCARCE vibes &amp; original GIFs</strong></summary>
+## <img src="assets/section-11.svg" width="100%" alt="LET’S CONNECT"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:398BFF,25:174994,50:69ACFF,75:00F7FF,100:00FF88&height=220&section=header&text=SCARCE&fontSize=90&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Digital%20Architect%20%7C%20AI%20Visioneer%20%7C%20Code%20Craftsman&descAlignY=55&descSize=20" width="100%"/>
-
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20CV-174994?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Status-Coding-174994?style=flat-square" alt="Status"/>
+<p align="center"><img src="assets/connect.svg" width="100%" alt="Open to research and open-source collaboration"/></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=600&color=1854AE&center=true&vCenter=true&width=900&lines=%E2%96%B6+FUTURISTIC+ENGINEER;%E2%96%B6+AI+%7C+ML+EXPLORER;%E2%96%B6+CYBERSECURITY;%E2%96%B6+AUTOMATION+ARCHITECT"/>
+<a href="mailto:amanpatel.2805@gmail.com"><img src="assets/link-0.svg" width="32%" alt="Email"/></a> <a href="https://www.linkedin.com/in/og-scarce"><img src="assets/link-1.svg" width="32%" alt="LinkedIn"/></a> <a href="https://github.com/OG-SCARCE/?tab=repositories"><img src="assets/link-2.svg" width="32%" alt="GitHub"/></a>
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="40">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="40">
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="40">
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="40">
+  <sub>
+    <b>Open to:</b> Research collaborations • Open-source contributions • Technical consulting • Interesting problems
+  </sub>
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-</div>
+<br>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80">
-  <img src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif" width="80">
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="80">
-  <img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="80">
+  <img src="https://img.shields.io/badge/Open%20Source-114989?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Innovative%20Projects-114989?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Tech%20Consulting-114989?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Mentorship-114989?style=flat-square"/>
 </p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400">
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="700">
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="70">
@@ -504,7 +460,13 @@ class DigitalArchitect {
   <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="70">
 </p>
 
+## <img src="assets/section-12.svg" width="100%" alt="SCARCE VIBES"/>
+
 <p align="center"> <img src="https://raw.githubusercontent.com/OG-SCARCE/OG-SCARCE/main/assets/gg.gif" alt="Animated Tech Graphic" width="400"/> </p>
+
+## <img src="assets/section-13.svg" width="100%" alt="QUOTE I LIVE BY"/>
+
+<img src="assets/closing.svg" width="100%" alt="The future belongs to those who build it."/>
 
  <div align="center">
    <table>
@@ -518,35 +480,13 @@ class DigitalArchitect {
    </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=1854AE&center=true&vCenter=true&width=400&lines=Thanks+for+visiting.;Let's+build+something+that+matters.;Star+my+repos+if+you+like+my+work!" alt="Footer"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:398BFF,25:174994,50:69ACFF,75:00FF88,100:5AE5EE&height=150&section=footer&text=KEEP%20BUILDING%20THE%20FUTURE!&fontSize=40&fontColor=FFFFFF&animation=twinkling&fontAlignY=80" width="100%"/>
-
-</details>
-
-<p align="center"><img src="assets/connect.svg" width="100%" alt="Open to research and open-source collaboration"/></p>
-
-<p align="center">
-<a href="mailto:amanpatel.2805@gmail.com"><img src="assets/link-0.svg" width="32%" alt="Email"/></a> <a href="https://www.linkedin.com/in/og-scarce"><img src="assets/link-1.svg" width="32%" alt="LinkedIn"/></a> <a href="https://github.com/OG-SCARCE/?tab=repositories"><img src="assets/link-2.svg" width="32%" alt="GitHub"/></a>
-</p>
-
-<details>
-<summary><strong>Collaboration &amp; mentorship</strong></summary>
-
-<p align="center">
-  <sub>
-    <b>Open to:</b> Research collaborations • Open-source contributions • Technical consulting • Interesting problems
-  </sub>
+  <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Visitors&color=2574BF&style=flat-square" alt="Visitor Count"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20Source-174994?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Innovative%20Projects-174994?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Tech%20Consulting-174994?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Mentorship-174994?style=flat-square"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=5EEAFF&center=true&vCenter=true&width=400&lines=Thanks+for+visiting.;Let's+build+something+that+matters.;Star+my+repos+if+you+like+my+work!" alt="Footer"/>
 </p>
 
-</details>
+<img src="assets/logout.svg" width="100%" alt="Keep building"/>
 
-<img src="assets/closing.svg" width="100%" alt="The future belongs to those who build it. Thanks for visiting."/>
+<img src="assets/line.svg" width="100%" alt=""/>
