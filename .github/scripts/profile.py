@@ -33,6 +33,41 @@ def save(name,h,body,css=''):
 {body}</svg>"""
     (ASSETS/(name+'.svg')).write_text(svg)
 
+def project_links(names):
+    directory=ASSETS/'projects'
+    directory.mkdir(exist_ok=True)
+    font=re.search(r'@font-face\{font-family:S;[^}]+\}',(ASSETS/'hero.svg').read_text())[0]
+    icons=[
+        'M20 3L35 9V19Q35 30 20 38Q5 30 5 19V9ZM13 20L18 25 28 14',
+        'M15 18L23 10Q34 0 38 14L29 24H24M26 22L17 32Q5 42 3 26L11 17H16M12 28L28 12',
+        'M12 10L2 20 12 30M28 10L38 20 28 30M24 4L16 36',
+        'M3 8H37V33H3ZM3 15H37M9 21H18V28H9ZM23 21H31M23 27H30',
+        'M4 21V18A16 16 0 0 1 36 18V21M4 20H10V33H4ZM30 20H36V33H30ZM16 18V26M23 13V30',
+        'M29 3L8 23 20 36H32M17 25H37','M3 7H18Q20 9 20 13Q20 7 25 7H37V31H26L20 35 14 31H3ZM20 13V35',
+        'M20 2L38 20 20 38 2 20ZM16 15Q19 9 25 15T20 24M20 28V29',
+        'M20 2Q40 20 20 37Q0 20 20 2ZM20 17V39',
+        'M2 14L20 5 38 14 20 23ZM9 19V29Q20 36 31 29V19M37 15V29',
+        'M20 2L36 11V29L20 38 4 29V11ZM4 11L20 20 36 11M20 20V38',
+        'M3 10H16L20 15H37V34H3ZM16 25H26M21 20V30']
+    colors=['#56dbff','#ab9cff','#57e2be','#ffb863','#65e782','#ffb863']
+    links=[]
+    for idx,(slug,title) in enumerate(names):
+        color=colors[idx%len(colors)]
+        path=icons[min(idx,11)]
+        title=html.escape(title)
+        size=min(29, 505/max(1,len(title)))
+        file='all.svg' if not slug else 'repo-'+slug+'.svg'
+        svg=f"""<svg xmlns="http://www.w3.org/2000/svg" width="490" height="84" viewBox="0 0 490 84">
+<style>{font}text{{font-family:S,sans-serif;fill:#e0eeff}}@media(prefers-color-scheme:light){{text{{fill:#123555}}}}@media(prefers-reduced-motion:no-preference){{.arrow{{animation:nudge 6s {idx*0.28:.2f}s infinite}}@keyframes nudge{{10%{{transform:translate(4px,-4px)}}0%,20%,100%{{transform:none}}}}}}</style>
+<path d="M21 81H471" stroke="#30506d" opacity=".55"/>
+<g fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path transform="translate(23 20)" d="{path}"/><path class="arrow" d="M441 50L460 31M442 31H460V49"/></g>
+<text x="82" y="50" font-size="{size}">{title}</text></svg>"""
+        (directory/file).write_text(svg)
+        url=ROOT+'/'+slug if slug else ROOT+'?tab=repositories'
+        links.append(f'<a href="{url}"><img src="assets/projects/{file}" width="49%" alt="{title}"/></a>')
+    return '<p align="center">\n'+'<br/>\n'.join(' '.join(links[i:i+2]) for i in range(0,len(links),2))+'\n</p>'
+
 def catalog(repos):
     featured={'ONSLAUGHT','CAMPUS-SYNC','ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM','SMART-ROAD-STUD-WEBSITE'}
     groups={'Apps & tools':['THREAT-LENS','CHAIN-PROOF','CODE-REFINE','PORTFOLIO','SPOTIFY-CLONE'],
@@ -41,16 +76,10 @@ def catalog(repos):
     aliases={'CIPHERSCHOOL-MONGODB-WORKSHOP':'MongoDB Workshop','SECTION-48-PROBLEM-DRIVEN-PROGRAMMING':'Section 48 PDP','SOLIDWORKS':'SolidWorks Drone','LEETCODE':'LeetCode','SHADOW-FOX-INTERNSHIP':'ShadowFox Internship'}
     remaining=set(repos)-featured-{USER}
     groups['More projects']=sorted(remaining.difference(*groups.values()))
-    rows=['<!-- catalog:start -->','**More public projects**']
-    for category,names in groups.items():
-        links=[]
-        for name in names:
-            if name in remaining:
-                title=aliases.get(name,name.replace('-',' ').title())
-                links.append(f'<a href="{ROOT}/{name}">{html.escape(title)}</a>')
-        if links:
-            rows.append('<strong>'+html.escape(category)+'</strong> &nbsp; '+' · '.join(links))
-    rows.extend([f'[Browse all public repositories]({ROOT}?tab=repositories)','<!-- catalog:end -->'])
+    items=[(name,aliases.get(name,name.replace('-',' ').title()))
+           for group in groups.values() for name in group if name in remaining]
+    items.append(('', 'All repositories'))
+    rows=['<!-- catalog:start -->',project_links(items),'<!-- catalog:end -->']
     p=Path('README.md')
     updated,n=re.subn('<!-- catalog:start -->.*?<!-- catalog:end -->','\n\n'.join(rows),p.read_text(),flags=re.S)
     assert n==1
@@ -77,17 +106,10 @@ def build(profile,repos,calendar):
         cups+=label(x,127,f'{value:,}',40,'#e1f7ff')+label(x,162,title,22,color)
     cups+=label(500,209,f"GitHub  /  Activity over 365 days ending {days[-1][0]}",20)
     save('trophies',225,cups,'.spark{animation:glint 6s infinite}@keyframes glint{0%,26%,100%{opacity:.1}12%{opacity:1}}')
-    palette=['#16283e','#184e81','#247aff','#2dbbdf','#76ffec']
-    grid=''
     weeks=defaultdict(int)
-    for day,level,n in days:
+    for day,_,n in days:
         ix=(day-days[0][0]).days+(days[0][0].weekday()+1)%7
-        w,y=divmod(ix,7)
-        weeks[w]+=n
-        grid+=f'<rect x="{20+18*w}" y="{10+18*y}" width="15" height="15" rx="3" fill="{palette[level]}"/>'
-    trail='M28 18'+''.join(('H964' if i%2==0 else 'H28')+('v18' if i<6 else '') for i in range(7))
-    grid+=f'<path d="{trail}" class="snake" fill="none" stroke="#bd91ff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="94 6600"/>'
-    save('contributions',150,grid,'.snake{animation:travel 30s linear infinite}@keyframes travel{to{stroke-dashoffset:-6694}}')
+        weeks[ix//7]+=n
     city=''
     for w,n in weeks.items():
         h=5+round(132*n/max(1,max(weeks.values())))

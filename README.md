@@ -17,7 +17,7 @@
 </div>
 
 <p align="center">
-<img src="assets/terminal.svg" width="100%" alt="FUTURISTIC ENGINEER · AI / ML EXPLORER · CYBERSECURITY · AUTOMATION ARCHITECT"/>
+<img src="assets/terminal.svg" width="100%" alt="STUDENT · AI / ML EXPLORER · CYBERSECURITY · LEARNING AUTOMATION"/>
 </p>
 
 <p align="center">
@@ -40,12 +40,11 @@
 
 <img src="assets/section-01.svg" width="100%" alt="WHOAMI"/>
 
-<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • GitHub avatar assembled from particles"/></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Student • GitHub avatar assembled from particles"/></p>
 
 ```yaml
 name: SCARCE
-role: Digital Architect & Innovation Engineer
-location: Digital Universe
+role: Student
 status: Developing study tools
 
 current_project:
@@ -54,7 +53,7 @@ current_project:
   stack: [Python, JavaScript, SQLite, PostgreSQL]
   status: In Development
 
-expertise:
+interests:
   - Artificial Intelligence & Machine Learning
   - Computer Vision & Image Processing
   - Cybersecurity & Ethical Hacking
@@ -69,7 +68,13 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <p align="center"><img src="assets/about-life.svg" width="100%" alt="Projects and interests"/></p>
 
-<img src="assets/contributions.svg" width="100%" alt="My GitHub contributions with an animated snake"/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+    <img alt="Animated contribution snake by Platane" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
 
 <img src="assets/section-02.svg" width="100%" alt="TECH STACK"/>
 
@@ -139,15 +144,14 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <!-- catalog:start -->
 
-**More public projects**
-
-<strong>Apps &amp; tools</strong> &nbsp; <a href="https://github.com/OG-SCARCE/THREAT-LENS">Threat Lens</a> · <a href="https://github.com/OG-SCARCE/CHAIN-PROOF">Chain Proof</a> · <a href="https://github.com/OG-SCARCE/CODE-REFINE">Code Refine</a> · <a href="https://github.com/OG-SCARCE/PORTFOLIO">Portfolio</a> · <a href="https://github.com/OG-SCARCE/SPOTIFY-CLONE">Spotify Clone</a>
-
-<strong>Practice</strong> &nbsp; <a href="https://github.com/OG-SCARCE/LEETCODE">LeetCode</a> · <a href="https://github.com/OG-SCARCE/PROGRAMMING-JOURNEY">Programming Journey</a> · <a href="https://github.com/OG-SCARCE/SECTION-48-PROBLEM-DRIVEN-PROGRAMMING">Section 48 PDP</a>
-
-<strong>Workshops &amp; design</strong> &nbsp; <a href="https://github.com/OG-SCARCE/CIPHERSCHOOL-MONGODB-WORKSHOP">MongoDB Workshop</a> · <a href="https://github.com/OG-SCARCE/SHADOW-FOX-INTERNSHIP">ShadowFox Internship</a> · <a href="https://github.com/OG-SCARCE/SOLIDWORKS">SolidWorks Drone</a>
-
-[Browse all public repositories](https://github.com/OG-SCARCE?tab=repositories)
+<p align="center">
+<a href="https://github.com/OG-SCARCE/THREAT-LENS"><img src="assets/projects/repo-THREAT-LENS.svg" width="49%" alt="Threat Lens"/></a> <a href="https://github.com/OG-SCARCE/CHAIN-PROOF"><img src="assets/projects/repo-CHAIN-PROOF.svg" width="49%" alt="Chain Proof"/></a><br/>
+<a href="https://github.com/OG-SCARCE/CODE-REFINE"><img src="assets/projects/repo-CODE-REFINE.svg" width="49%" alt="Code Refine"/></a> <a href="https://github.com/OG-SCARCE/PORTFOLIO"><img src="assets/projects/repo-PORTFOLIO.svg" width="49%" alt="Portfolio"/></a><br/>
+<a href="https://github.com/OG-SCARCE/SPOTIFY-CLONE"><img src="assets/projects/repo-SPOTIFY-CLONE.svg" width="49%" alt="Spotify Clone"/></a> <a href="https://github.com/OG-SCARCE/LEETCODE"><img src="assets/projects/repo-LEETCODE.svg" width="49%" alt="LeetCode"/></a><br/>
+<a href="https://github.com/OG-SCARCE/PROGRAMMING-JOURNEY"><img src="assets/projects/repo-PROGRAMMING-JOURNEY.svg" width="49%" alt="Programming Journey"/></a> <a href="https://github.com/OG-SCARCE/SECTION-48-PROBLEM-DRIVEN-PROGRAMMING"><img src="assets/projects/repo-SECTION-48-PROBLEM-DRIVEN-PROGRAMMING.svg" width="49%" alt="Section 48 PDP"/></a><br/>
+<a href="https://github.com/OG-SCARCE/CIPHERSCHOOL-MONGODB-WORKSHOP"><img src="assets/projects/repo-CIPHERSCHOOL-MONGODB-WORKSHOP.svg" width="49%" alt="MongoDB Workshop"/></a> <a href="https://github.com/OG-SCARCE/SHADOW-FOX-INTERNSHIP"><img src="assets/projects/repo-SHADOW-FOX-INTERNSHIP.svg" width="49%" alt="ShadowFox Internship"/></a><br/>
+<a href="https://github.com/OG-SCARCE/SOLIDWORKS"><img src="assets/projects/repo-SOLIDWORKS.svg" width="49%" alt="SolidWorks Drone"/></a> <a href="https://github.com/OG-SCARCE?tab=repositories"><img src="assets/projects/all.svg" width="49%" alt="All repositories"/></a>
+</p>
 
 <!-- catalog:end -->
 
@@ -156,7 +160,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="assets/levels.svg" width="100%" alt="Artificial Intelligence 95%, Computer Vision 95%, Java Development 90%, Python Programming 90%, Cybersecurity 85%, Game Development 80%, IoT &amp; Embedded 85%, Web Development 80%"/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Specialty-Real--time%20CV%20Systems-114989?style=flat-square&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Learning-Real--time%20CV%20Systems-114989?style=flat-square&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Approach-Performance--First-114989?style=flat-square&logo=speedtest&logoColor=white" />
   <img src="https://img.shields.io/badge/Mindset-Ship%20%26%20Iterate-114989?style=flat-square&logo=rocket&logoColor=white" />
 </p>
@@ -185,10 +189,10 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="assets/skill-radar.svg" width="100%" alt="AI &amp; Machine Learning · TensorFlow 95% · PyTorch 90% · OpenCV 95% · Scikit-Learn 80% · Keras 75% · ONNX 65% · Programming Languages · Java 95% · Python 95% · C++ 90% · JavaScript 80% · TypeScript 75% · Bash 85% · DevOps &amp; Tools · Docker 90% · Kubernetes 75% · Git 95% · Linux 90% · CI/CD 80% · AWS 75% · Security &amp; Networking · Pen Testing 90% · Cryptography 80% · Network Sec 95% · Reverse Eng 75% · OSINT 85% · Forensics 75%"/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Expert-114989?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0B1C2A"/>
-  <img src="https://img.shields.io/badge/CV-Master-114989?style=flat-square&logo=opencv&logoColor=white&labelColor=0B1C2A"/>
-  <img src="https://img.shields.io/badge/Security-Advanced-114989?style=flat-square&logo=hackthebox&logoColor=white&labelColor=0B1C2A"/>
-  <img src="https://img.shields.io/badge/DevOps-Pro-114989?style=flat-square&logo=docker&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/AI-Learning-114989?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/CV-Practice-114989?style=flat-square&logo=opencv&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/Security-Exploring-114989?style=flat-square&logo=hackthebox&logoColor=white&labelColor=0B1C2A"/>
+  <img src="https://img.shields.io/badge/DevOps-Learning-114989?style=flat-square&logo=docker&logoColor=white&labelColor=0B1C2A"/>
   <img src="https://img.shields.io/badge/GameDev-Enthusiast-114989?style=flat-square&logo=unity&logoColor=white&labelColor=0B1C2A"/>
 </p>
 
@@ -221,7 +225,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </p>
 
 ```javascript
-class DigitalArchitect {
+class Student {
     constructor() {
         this.name = "SCARCE";
         this.fuel = ["Coffee", "Algorithms", "Passion"];
@@ -236,7 +240,7 @@ class DigitalArchitect {
         while (alive) {
             this.drinkCoffee();
             this.writeCode();
-            this.innovate();
+            this.study();
         }
     }
 
@@ -256,7 +260,7 @@ class DigitalArchitect {
 
 <p align="center">
   <sub>
-    <b>Open to:</b> Research collaborations • Open-source contributions • Technical consulting • Interesting problems
+    <b>Open to:</b> Research collaborations • Open-source contributions • Study groups • Hackathons
   </sub>
 </p>
 
@@ -265,8 +269,8 @@ class DigitalArchitect {
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20Source-114989?style=flat-square"/>
   <img src="https://img.shields.io/badge/Innovative%20Projects-114989?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Tech%20Consulting-114989?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Mentorship-114989?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Study%20Groups-114989?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Peer%20Learning-114989?style=flat-square"/>
 </p>
 
 <p align="center">
