@@ -29,7 +29,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Computer%20Vision-114989?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Building-Onslaught%20Game-114989?style=flat-square&logo=gamepad&logoColor=white" />
+  <img src="https://img.shields.io/badge/Building-StudyCircle-114989?style=flat-square&logo=bookstack&logoColor=white" />
   <img src="https://img.shields.io/badge/Learning-MLOps%20%26%20Edge%20AI-114989?style=flat-square&logo=kubernetes&logoColor=white" />
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-114989?style=flat-square&logo=handshake&logoColor=white" />
 </p>
@@ -46,12 +46,12 @@
 name: SCARCE
 role: Digital Architect & Innovation Engineer
 location: Digital Universe
-status: Building 24/7
+status: Developing study tools
 
 current_project:
-  name: "Onslaught"
-  type: Face Recognition 2D Shooter Game
-  stack: [Java, OpenCV, JavaFX]
+  name: "StudyCircle"
+  type: Study group tracker for classmates
+  stack: [Python, JavaScript, SQLite, PostgreSQL]
   status: In Development
 
 expertise:
@@ -69,13 +69,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <p align="center"><img src="assets/about-life.svg" width="100%" alt="Projects and interests"/></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="Animated contribution snake by Platane" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</p>
+<img src="assets/contributions.svg" width="100%" alt="My GitHub contributions with an animated snake"/>
 
 <img src="assets/section-02.svg" width="100%" alt="TECH STACK"/>
 
@@ -116,6 +110,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="assets/section-04.svg" width="100%" alt="ACHIEVEMENTS"/>
 
+<img src="assets/trophies.svg" width="100%" alt="Public GitHub metrics — repositories, stars, active days and contributions"/>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Commits-Active_Coder-114989?style=flat-square&logo=git&logoColor=white" alt="Commits"/>
   <img src="https://img.shields.io/badge/Stars-Rising_Star-114989?style=flat-square&logo=github&logoColor=white" alt="Stars"/>
@@ -129,7 +125,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="assets/section-05.svg" width="100%" alt="FEATURED PROJECTS"/>
 
-<p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/id-dashboard.svg" width="100%" alt="Explore Onslaught on GitHub"/></a></p>
+<img src="assets/id-dashboard.svg" width="100%" alt="Current project — StudyCircle. A mobile-friendly study group tracker with shared tasks, deadlines and class progress."/>
 
 <p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/login.svg" width="49%" alt="Face Recognition Login"/></a> <a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE"><img src="assets/road.svg" width="49%" alt="Smart Road Studs"/></a></p>
 
@@ -140,6 +136,20 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <p align="left"><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/GameBoard.java"><img src="assets/src-game-board.svg" width="16%" alt="Game board"/></a><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/EnemyGenerator.java"><img src="assets/src-enemy-spawns.svg" width="16%" alt="Enemy spawns"/></a><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/SpriteSheetLoader.java"><img src="assets/src-sprites.svg" width="16%" alt="Sprites"/></a></p>
 
 <p align="center"><a href="https://github.com/OG-SCARCE/CAMPUS-SYNC"><img src="assets/campus.svg" width="49%" alt="CampusSync"/></a> <a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM"><img src="assets/esports.svg" width="49%" alt="Esports Tournament Manager"/></a></p>
+
+<!-- catalog:start -->
+
+**More public projects**
+
+<strong>Apps &amp; tools</strong> &nbsp; <a href="https://github.com/OG-SCARCE/THREAT-LENS">Threat Lens</a> · <a href="https://github.com/OG-SCARCE/CHAIN-PROOF">Chain Proof</a> · <a href="https://github.com/OG-SCARCE/CODE-REFINE">Code Refine</a> · <a href="https://github.com/OG-SCARCE/PORTFOLIO">Portfolio</a> · <a href="https://github.com/OG-SCARCE/SPOTIFY-CLONE">Spotify Clone</a>
+
+<strong>Practice</strong> &nbsp; <a href="https://github.com/OG-SCARCE/LEETCODE">LeetCode</a> · <a href="https://github.com/OG-SCARCE/PROGRAMMING-JOURNEY">Programming Journey</a> · <a href="https://github.com/OG-SCARCE/SECTION-48-PROBLEM-DRIVEN-PROGRAMMING">Section 48 PDP</a>
+
+<strong>Workshops &amp; design</strong> &nbsp; <a href="https://github.com/OG-SCARCE/CIPHERSCHOOL-MONGODB-WORKSHOP">MongoDB Workshop</a> · <a href="https://github.com/OG-SCARCE/SHADOW-FOX-INTERNSHIP">ShadowFox Internship</a> · <a href="https://github.com/OG-SCARCE/SOLIDWORKS">SolidWorks Drone</a>
+
+[Browse all public repositories](https://github.com/OG-SCARCE?tab=repositories)
+
+<!-- catalog:end -->
 
 <img src="assets/section-06.svg" width="100%" alt="SKILL LEVELS"/>
 
@@ -152,6 +162,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 </p>
 
 <img src="assets/section-07.svg" width="100%" alt="CONTRIBUTION CALENDAR"/>
+
+<img src="assets/skyline.svg" width="100%" alt="Weekly contribution skyline with an arcade flyover"/>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OG-SCARCE&theme=github_dark" width="98%" alt="Profile Details"/>
@@ -182,23 +194,23 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="assets/section-09.svg" width="100%" alt="LIVE STATUS"/>
 
-<sub>Personal status board · Badges and progress estimates are updated manually.</sub>
+<sub>Current build · StudyCircle &nbsp; / &nbsp; Project and learning estimates below are self-reported.</sub>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-114989?style=flat-square&labelColor=0B1C2A" alt="Online"/>
-  <img src="https://img.shields.io/badge/LIVE-CODING_NOW-114989?style=flat-square&labelColor=0B1C2A" alt="Live"/>
+  <img src="https://img.shields.io/badge/PROJECT-StudyCircle-114989?style=flat-square&labelColor=0B1C2A" alt="StudyCircle"/>
+  <img src="https://img.shields.io/badge/STATUS-In_development-114989?style=flat-square&labelColor=0B1C2A" alt="In development"/>
   <img src="https://img.shields.io/badge/ENERGY-MAXIMUM-114989?style=flat-square&labelColor=0B1C2A" alt="Energy"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Onslaught+in+development;%5BSYSTEM%5D+Coffee+level+critical;%5BSYSTEM%5D+Debugging+in+progress;%5BSYSTEM%5D+Learning+Edge+AI+and+MLOps" alt="System Status"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Building+StudyCircle;%5BSYSTEM%5D+Coffee+level+critical;%5BSYSTEM%5D+Debugging+in+progress;%5BSYSTEM%5D+Learning+Edge+AI+and+MLOps" alt="System Status"/>
 </p>
 
-<img src="assets/progress.svg" width="100%" alt="Onslaught engine 90%, Edge AI &amp; MLOps 60%, Quantum ML &amp; neural nets 40%"/>
+<img src="assets/progress.svg" width="100%" alt="StudyCircle in development, Edge AI &amp; MLOps 60%, Quantum ML &amp; neural nets 40%"/>
 
 <p align="center">
-  <img src="https://img.shields.io/github/last-commit/OG-SCARCE/OG-SCARCE?label=Last%20Active&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Last Active"/>
-  <img src="https://img.shields.io/github/commit-activity/w/OG-SCARCE/OG-SCARCE?label=Weekly%20Commits&style=flat-square&color=2574BF&logo=git&logoColor=white&labelColor=0B1C2A" alt="Weekly Commits"/>
+  <img src="https://img.shields.io/github/last-commit/OG-SCARCE/OG-SCARCE?label=Profile%20update&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Last Active"/>
+  <img src="https://img.shields.io/github/commit-activity/w/OG-SCARCE/OG-SCARCE?label=Profile%20commits&style=flat-square&color=2574BF&logo=git&logoColor=white&labelColor=0B1C2A" alt="Weekly Commits"/>
   <img src="https://img.shields.io/github/repo-size/OG-SCARCE/OG-SCARCE?label=Profile%20Size&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Repo Size"/>
 </p>
 
