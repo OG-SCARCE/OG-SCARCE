@@ -40,7 +40,7 @@
 
 <img src="assets/section-01.svg" width="100%" alt="WHOAMI"/>
 
-<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Computer vision and game development"/></p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • GitHub avatar assembled from particles"/></p>
 
 ```yaml
 name: SCARCE
@@ -170,41 +170,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 <img src="assets/section-08.svg" width="100%" alt="SKILL RADAR"/>
 
-**🧠 AI & Machine Learning**
-
-<img src="https://img.shields.io/badge/TensorFlow-95%25-114989?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-90%25-114989?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-95%25-114989?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-80%25-114989?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-75%25-114989?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/ONNX-65%25-114989?style=flat-square&logo=onnx&logoColor=white"/>
-
-**💻 Programming Languages**
-
-<img src="https://img.shields.io/badge/Java-95%25-114989?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-95%25-114989?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-90%25-114989?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-80%25-114989?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-75%25-114989?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bash-85%25-114989?style=flat-square&logo=gnubash&logoColor=white"/>
-
-**🔧 DevOps & Tools**
-
-<img src="https://img.shields.io/badge/Docker-90%25-114989?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-75%25-114989?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-95%25-114989?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-90%25-114989?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/CI%2FCD-80%25-114989?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-75%25-114989?style=flat-square&logo=amazonaws&logoColor=white"/>
-
-**🛡️ Security & Networking**
-
-<img src="https://img.shields.io/badge/Pen_Testing-90%25-114989?style=flat-square&logo=hackthebox&logoColor=black"/>
-<img src="https://img.shields.io/badge/Cryptography-80%25-114989?style=flat-square&logo=letsencrypt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Network_Sec-95%25-114989?style=flat-square&logo=wireshark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Reverse_Eng-75%25-114989?style=flat-square&logo=reverbnation&logoColor=white"/>
-<img src="https://img.shields.io/badge/OSINT-85%25-114989?style=flat-square&logo=osano&logoColor=white"/>
-<img src="https://img.shields.io/badge/Forensics-75%25-114989?style=flat-square&logo=scrutinizerci&logoColor=black"/>
+<img src="assets/skill-radar.svg" width="100%" alt="AI &amp; Machine Learning · TensorFlow 95% · PyTorch 90% · OpenCV 95% · Scikit-Learn 80% · Keras 75% · ONNX 65% · Programming Languages · Java 95% · Python 95% · C++ 90% · JavaScript 80% · TypeScript 75% · Bash 85% · DevOps &amp; Tools · Docker 90% · Kubernetes 75% · Git 95% · Linux 90% · CI/CD 80% · AWS 75% · Security &amp; Networking · Pen Testing 90% · Cryptography 80% · Network Sec 95% · Reverse Eng 75% · OSINT 85% · Forensics 75%"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Expert-114989?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0B1C2A"/>
@@ -219,13 +185,13 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <sub>Personal status board · Badges and progress estimates are updated manually.</sub>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2_STATUS-ONLINE-114989?style=flat-square&labelColor=0B1C2A" alt="Online"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%B4_LIVE-CODING_NOW-114989?style=flat-square&labelColor=0B1C2A" alt="Live"/>
-  <img src="https://img.shields.io/badge/%E2%9A%A1_ENERGY-MAXIMUM-114989?style=flat-square&labelColor=0B1C2A" alt="Energy"/>
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-114989?style=flat-square&labelColor=0B1C2A" alt="Online"/>
+  <img src="https://img.shields.io/badge/LIVE-CODING_NOW-114989?style=flat-square&labelColor=0B1C2A" alt="Live"/>
+  <img src="https://img.shields.io/badge/ENERGY-MAXIMUM-114989?style=flat-square&labelColor=0B1C2A" alt="Energy"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Status%3A+OPERATIONAL+%E2%9C%93;%5BSYSTEM%5D+Current+Project%3A+Onslaught+Game+%F0%9F%8E%AE;%5BSYSTEM%5D+Coffee+Level%3A+CRITICAL+%E2%98%95;%5BSYSTEM%5D+Bug+Count%3A+Decreasing...+%F0%9F%90%9B;%5BSYSTEM%5D+Commit+Streak%3A+ACTIVE+%F0%9F%94%A5;%5BSYSTEM%5D+Learning%3A+Edge+AI+%26+MLOps+%F0%9F%A7%A0;%5BSYSTEM%5D+Mood%3A+Building+the+Future+%F0%9F%9A%80" alt="System Status"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Onslaught+in+development;%5BSYSTEM%5D+Coffee+level+critical;%5BSYSTEM%5D+Debugging+in+progress;%5BSYSTEM%5D+Learning+Edge+AI+and+MLOps" alt="System Status"/>
 </p>
 
 <img src="assets/progress.svg" width="100%" alt="Onslaught engine 90%, Edge AI &amp; MLOps 60%, Quantum ML &amp; neural nets 40%"/>
@@ -307,8 +273,8 @@ class DigitalArchitect {
 <img src="assets/closing.svg" width="100%" alt="The future belongs to those who build it."/>
 
  <div align="center">
-   ☕ Fueled by caffeine, algorithms &amp; chaos.<br>
-   🔥 Let's create something extraordinary.
+   <img src="assets/coffee.svg" width="20" alt=""/> Fueled by caffeine, algorithms &amp; chaos.<br>
+   <img src="assets/bolt.svg" width="20" alt=""/> Let's create something extraordinary.
    </div>
 
 <p align="center">
