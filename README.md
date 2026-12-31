@@ -1,11 +1,9 @@
-<img src="assets/line.svg" width="100%" alt=""/>
-
 <img src="assets/banner.svg" width="100%" alt="SCARCE · Cybersecurity, AI and game development"/>
 
 <div align="center">
 
   <a href="https://github.com/OG-SCARCE">
-    <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Views&color=2574BF&style=flat-square" alt="Profile Views"/>
+    <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&amp;color=2574bf" alt="Profile views"/>
   </a>
   <a href="https://github.com/OG-SCARCE?tab=followers">
     <img src="https://img.shields.io/github/followers/OG-SCARCE?label=Followers&style=flat-square&color=2574BF&logo=github" alt="Followers"/>
@@ -18,10 +16,8 @@
 
 </div>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=600&color=5EEAFF&center=true&vCenter=true&width=900&lines=%E2%96%B6+FUTURISTIC+ENGINEER;%E2%96%B6+AI+%7C+ML+EXPLORER;%E2%96%B6+CYBERSECURITY;%E2%96%B6+AUTOMATION+ARCHITECT"/>
+<img src="assets/terminal.svg" width="100%" alt="FUTURISTIC ENGINEER · AI / ML EXPLORER · CYBERSECURITY · AUTOMATION ARCHITECT"/>
 </p>
 
 <p align="center">
@@ -42,15 +38,9 @@
   <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 </div>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-01.svg" width="100%" alt="WHOAMI"/>
+<img src="assets/section-01.svg" width="100%" alt="WHOAMI"/>
 
 <p align="center"><img src="assets/hero.svg" width="100%" alt="SCARCE • Computer vision and game development"/></p>
-
-<table>
-<tr>
-<td width="55%">
 
 ```yaml
 name: SCARCE
@@ -75,14 +65,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
              Innovation is the destination."
 ```
 
-</td>
-<td width="45%" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%" alt="Coding"/>
-
-</td>
-</tr>
-</table>
+<p align="center"><img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="44%" alt="Coding"/></p>
 
 <p align="center"><img src="assets/about-life.svg" width="100%" alt="Projects and interests"/></p>
 
@@ -94,54 +77,25 @@ philosophy: "Code is poetry. Bugs are plot twists.
   </picture>
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-02.svg" width="100%" alt="TECH STACK"/>
+<img src="assets/section-02.svg" width="100%" alt="TECH STACK"/>
 
 <p align="center"><img src="assets/stack.svg" width="100%" alt="Languages, vision libraries and development tools"/></p>
 
-<table>
-<tr>
-<td align="center" width="50%">
-
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript&theme=dark" alt="java, python, cpp, c, javascript" />
-<br>
-<img src="https://skillicons.dev/icons?i=typescript,html,css,matlab,bash&theme=dark" alt="typescript, html, css, matlab, bash" />
-
-</td>
-<td align="center" width="50%">
+<p align="center"><img width="44%" src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript&theme=dark" alt="java, python, cpp, c, javascript" /> <img width="44%" src="https://skillicons.dev/icons?i=typescript,html,css,matlab,bash&theme=dark" alt="typescript, html, css, matlab, bash" /></p>
 
 **Frameworks & Libraries**
 
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,react,nextjs&theme=dark" alt="opencv, tensorflow, pytorch, react, nextjs" />
-<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,bootstrap,tailwind&theme=dark" alt="nodejs, express, spring, bootstrap, tailwind" />
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
+<p align="center"><img width="44%" src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch,react,nextjs&theme=dark" alt="opencv, tensorflow, pytorch, react, nextjs" /> <img width="44%" src="https://skillicons.dev/icons?i=nodejs,express,spring,bootstrap,tailwind&theme=dark" alt="nodejs, express, spring, bootstrap, tailwind" /></p>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark" alt="git, github, docker, kubernetes, vscode" />
-<br>
-<img src="https://skillicons.dev/icons?i=idea,eclipse,vim,maven,linux&theme=dark" alt="idea, eclipse, vim, maven, linux" />
-
-</td>
-<td align="center" width="50%">
+<p align="center"><img width="44%" src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,vscode&theme=dark" alt="git, github, docker, kubernetes, vscode" /> <img width="44%" src="https://skillicons.dev/icons?i=idea,eclipse,vim,maven,linux&theme=dark" alt="idea, eclipse, vim, maven, linux" /></p>
 
 **Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,redis&theme=dark" alt="mysql, mongodb, postgresql, firebase, redis" />
-<br>
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,nginx,figma&theme=dark" alt="aws, azure, gcp, nginx, figma" />
-
-</td>
-</tr>
-</table>
+<p align="center"><img width="44%" src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,firebase,redis&theme=dark" alt="mysql, mongodb, postgresql, firebase, redis" /> <img width="44%" src="https://skillicons.dev/icons?i=aws,azure,gcp,nginx,figma&theme=dark" alt="aws, azure, gcp, nginx, figma" /></p>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80">
@@ -150,31 +104,17 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif" width="80">
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/activity.svg" width="100%" alt="GITHUB ANALYTICS"/>
-
-<div align="center">
-<img src="assets/line.svg" width="100%" alt=""/>
-</div>
-
-<br>
+<img src="assets/activity.svg" width="100%" alt="GITHUB ANALYTICS"/>
 
 <p align="center">
   <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=OG-SCARCE&theme=github-dark-blue&hide_border=true&background=030810&stroke=161B22&ring=58A6FF&fire=55DEEA&currStreakNum=C2D6F2&sideNums=C2D6F2&currStreakLabel=58A6FF&sideLabels=C2D6F2&dates=C2D6F2" alt="Streak Stats"/>
 </p>
 
-<div align="center">
-<img src="assets/line.svg" width="100%" alt=""/>
-</div>
-
-<br>
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=OG-SCARCE&bg_color=030810&color=99CEFF&line=398BFF&point=5AE5EE&area=true&hide_border=true&custom_title=Contribution%20Graph&area_color=12468A" width="98%" alt="Activity Graph"/>
 </p>
 
-## <img src="assets/section-04.svg" width="100%" alt="ACHIEVEMENTS"/>
+<img src="assets/section-04.svg" width="100%" alt="ACHIEVEMENTS"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Commits-Active_Coder-114989?style=flat-square&logo=git&logoColor=white" alt="Commits"/>
@@ -187,64 +127,23 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://img.shields.io/badge/Followers-Influencer-114989?style=flat-square&logo=github&logoColor=white" alt="Followers"/>
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-05.svg" width="100%" alt="FEATURED PROJECTS"/>
+<img src="assets/section-05.svg" width="100%" alt="FEATURED PROJECTS"/>
 
 <p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/id-dashboard.svg" width="100%" alt="Explore Onslaught on GitHub"/></a></p>
 
-<table>
+<p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/login.svg" width="49%" alt="Face Recognition Login"/></a> <a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE"><img src="assets/road.svg" width="49%" alt="Smart Road Studs"/></a></p>
 
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/login.svg" width="100%" alt="Face Recognition Login"/></a>
-<p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceRegistration.java">Registration</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceLogin.java">Login</a></p>
-</td>
-<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/SMART-ROAD-STUD-WEBSITE"><img src="assets/road.svg" width="100%" alt="Smart Road Studs"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/game.svg" width="100%" alt="Onslaught Game"/></a>
-<p><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/GameBoard.java">Game board</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/EnemyGenerator.java">Enemy spawns</a> · <a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/SpriteSheetLoader.java">Sprites</a></p>
-</td>
-<td width="50%" valign="top"><img src="assets/labs.svg" width="100%" alt="AI Labs"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/CAMPUS-SYNC"><img src="assets/campus.svg" width="100%" alt="CampusSync"/></a>
-</td>
-<td width="50%" valign="top"><a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM"><img src="assets/esports.svg" width="100%" alt="Esports Tournament Manager"/></a>
-</td>
-</tr>
-</table>
+<p align="left"><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceRegistration.java"><img src="assets/src-registration.svg" width="16%" alt="Registration"/></a><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28FACE%20RECOGNITION%29/src/FaceLogin.java"><img src="assets/src-login.svg" width="16%" alt="Login"/></a></p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
+<p align="center"><a href="https://github.com/OG-SCARCE/ONSLAUGHT"><img src="assets/game.svg" width="49%" alt="Onslaught Game"/></a> <img src="assets/labs.svg" width="49%" alt="AI Labs"/></p>
 
-## <img src="assets/section-06.svg" width="100%" alt="SKILL LEVELS"/>
+<p align="left"><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/GameBoard.java"><img src="assets/src-game-board.svg" width="16%" alt="Game board"/></a><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/EnemyGenerator.java"><img src="assets/src-enemy-spawns.svg" width="16%" alt="Enemy spawns"/></a><a href="https://github.com/OG-SCARCE/ONSLAUGHT/blob/main/ONSLAUGHT%20%28GAME%29/onslaught/src/com/onslaught/shooterGame/SpriteSheetLoader.java"><img src="assets/src-sprites.svg" width="16%" alt="Sprites"/></a></p>
 
-<table>
-<tr>
-<td width="50%">
+<p align="center"><a href="https://github.com/OG-SCARCE/CAMPUS-SYNC"><img src="assets/campus.svg" width="49%" alt="CampusSync"/></a> <a href="https://github.com/OG-SCARCE/ESPORTS-TOURNAMENT-MANAGEMENT-SYSTEM"><img src="assets/esports.svg" width="49%" alt="Esports Tournament Manager"/></a></p>
 
-| Skill | Level |
-|:---|:---:|
-| Artificial Intelligence | ![95%](https://geps.dev/progress/95?successColor=2574BF) |
-| Computer Vision | ![95%](https://geps.dev/progress/95?successColor=2574BF) |
-| Java Development | ![90%](https://geps.dev/progress/90?successColor=2574BF) |
-| Python Programming | ![90%](https://geps.dev/progress/90?successColor=2574BF) |
+<img src="assets/section-06.svg" width="100%" alt="SKILL LEVELS"/>
 
-</td>
-<td width="50%">
-
-| Skill | Level |
-|:---|:---:|
-| Cybersecurity | ![85%](https://geps.dev/progress/85?successColor=2574BF) |
-| Game Development | ![80%](https://geps.dev/progress/80?successColor=2574BF) |
-| IoT & Embedded | ![85%](https://geps.dev/progress/85?successColor=2574BF) |
-| Web Development | ![80%](https://geps.dev/progress/80?successColor=2574BF) |
-
-</td>
-</tr>
-</table>
+<img src="assets/levels.svg" width="100%" alt="Artificial Intelligence 95%, Computer Vision 95%, Java Development 90%, Python Programming 90%, Cybersecurity 85%, Game Development 80%, IoT &amp; Embedded 85%, Web Development 80%"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Specialty-Real--time%20CV%20Systems-114989?style=flat-square&logo=opencv&logoColor=white" />
@@ -252,11 +151,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://img.shields.io/badge/Mindset-Ship%20%26%20Iterate-114989?style=flat-square&logo=rocket&logoColor=white" />
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-07.svg" width="100%" alt="CONTRIBUTION CALENDAR"/>
+<img src="assets/section-07.svg" width="100%" alt="CONTRIBUTION CALENDAR"/>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OG-SCARCE&theme=github_dark" width="98%" alt="Profile Details"/>
@@ -273,15 +168,9 @@ philosophy: "Code is poetry. Bugs are plot twists.
 
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
+<img src="assets/section-08.svg" width="100%" alt="SKILL RADAR"/>
 
-## <img src="assets/section-08.svg" width="100%" alt="SKILL RADAR"/>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 🧠 AI & Machine Learning
+**🧠 AI & Machine Learning**
 
 <img src="https://img.shields.io/badge/TensorFlow-95%25-114989?style=flat-square&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-90%25-114989?style=flat-square&logo=pytorch&logoColor=white"/>
@@ -290,10 +179,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://img.shields.io/badge/Keras-75%25-114989?style=flat-square&logo=keras&logoColor=white"/>
 <img src="https://img.shields.io/badge/ONNX-65%25-114989?style=flat-square&logo=onnx&logoColor=white"/>
 
-</td>
-<td width="50%" align="center">
-
-### 💻 Programming Languages
+**💻 Programming Languages**
 
 <img src="https://img.shields.io/badge/Java-95%25-114989?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-95%25-114989?style=flat-square&logo=python&logoColor=white"/>
@@ -302,12 +188,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://img.shields.io/badge/TypeScript-75%25-114989?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bash-85%25-114989?style=flat-square&logo=gnubash&logoColor=white"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### 🔧 DevOps & Tools
+**🔧 DevOps & Tools**
 
 <img src="https://img.shields.io/badge/Docker-90%25-114989?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kubernetes-75%25-114989?style=flat-square&logo=kubernetes&logoColor=white"/>
@@ -316,10 +197,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://img.shields.io/badge/CI%2FCD-80%25-114989?style=flat-square&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-75%25-114989?style=flat-square&logo=amazonaws&logoColor=white"/>
 
-</td>
-<td width="50%" align="center">
-
-### 🛡️ Security & Networking
+**🛡️ Security & Networking**
 
 <img src="https://img.shields.io/badge/Pen_Testing-90%25-114989?style=flat-square&logo=hackthebox&logoColor=black"/>
 <img src="https://img.shields.io/badge/Cryptography-80%25-114989?style=flat-square&logo=letsencrypt&logoColor=white"/>
@@ -327,10 +205,6 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <img src="https://img.shields.io/badge/Reverse_Eng-75%25-114989?style=flat-square&logo=reverbnation&logoColor=white"/>
 <img src="https://img.shields.io/badge/OSINT-85%25-114989?style=flat-square&logo=osano&logoColor=white"/>
 <img src="https://img.shields.io/badge/Forensics-75%25-114989?style=flat-square&logo=scrutinizerci&logoColor=black"/>
-
-</td>
-</tr>
-</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Expert-114989?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0B1C2A"/>
@@ -340,9 +214,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://img.shields.io/badge/GameDev-Enthusiast-114989?style=flat-square&logo=unity&logoColor=white&labelColor=0B1C2A"/>
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-09.svg" width="100%" alt="LIVE STATUS"/>
+<img src="assets/section-09.svg" width="100%" alt="LIVE STATUS"/>
 
 <sub>Personal status board · Badges and progress estimates are updated manually.</sub>
 
@@ -356,37 +228,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=1500&pause=500&color=5EEAFF&center=true&vCenter=true&width=700&lines=%5BSYSTEM%5D+Status%3A+OPERATIONAL+%E2%9C%93;%5BSYSTEM%5D+Current+Project%3A+Onslaught+Game+%F0%9F%8E%AE;%5BSYSTEM%5D+Coffee+Level%3A+CRITICAL+%E2%98%95;%5BSYSTEM%5D+Bug+Count%3A+Decreasing...+%F0%9F%90%9B;%5BSYSTEM%5D+Commit+Streak%3A+ACTIVE+%F0%9F%94%A5;%5BSYSTEM%5D+Learning%3A+Edge+AI+%26+MLOps+%F0%9F%A7%A0;%5BSYSTEM%5D+Mood%3A+Building+the+Future+%F0%9F%9A%80" alt="System Status"/>
 </p>
 
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Building</b><br>
-<i>ONSLAUGHT Game Engine</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-90%25-114989?style=flat-square" alt="90%"/>
-<br>
-
-</td>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Learning</b><br>
-<i>Edge AI & MLOps Pipeline</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91-60%25-114989?style=flat-square" alt="60%"/>
-<br>
-
-</td>
-<td align="center" width="33%">
-
-<br>
-<b> Currently Exploring</b><br>
-<i>Quantum ML & Neural Archs</i><br><br>
-<img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-40%25-114989?style=flat-square" alt="40%"/>
-<br>
-
-</td>
-</tr>
-</table>
+<img src="assets/progress.svg" width="100%" alt="Onslaught engine 90%, Edge AI &amp; MLOps 60%, Quantum ML &amp; neural nets 40%"/>
 
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/OG-SCARCE/OG-SCARCE?label=Last%20Active&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Last Active"/>
@@ -394,9 +236,7 @@ philosophy: "Code is poetry. Bugs are plot twists.
   <img src="https://img.shields.io/github/repo-size/OG-SCARCE/OG-SCARCE?label=Profile%20Size&style=flat-square&color=2574BF&logo=github&logoColor=white&labelColor=0B1C2A" alt="Repo Size"/>
 </p>
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-10.svg" width="100%" alt="CODE PHILOSOPHY"/>
+<img src="assets/section-10.svg" width="100%" alt="CODE PHILOSOPHY"/>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Random Quote"/>
@@ -428,9 +268,7 @@ class DigitalArchitect {
 }
 ```
 
-<img src="assets/line.svg" width="100%" alt=""/>
-
-## <img src="assets/section-11.svg" width="100%" alt="LET’S CONNECT"/>
+<img src="assets/section-11.svg" width="100%" alt="LET’S CONNECT"/>
 
 <p align="center"><img src="assets/connect.svg" width="100%" alt="Open to research and open-source collaboration"/></p>
 
@@ -460,33 +298,21 @@ class DigitalArchitect {
   <img src="https://user-images.githubusercontent.com/74038190/235294015-47144047-25ab-417c-af1b-6746820a20ff.gif" width="70">
 </p>
 
-## <img src="assets/section-12.svg" width="100%" alt="SCARCE VIBES"/>
+<img src="assets/section-12.svg" width="100%" alt="SCARCE VIBES"/>
 
 <p align="center"> <img src="https://raw.githubusercontent.com/OG-SCARCE/OG-SCARCE/main/assets/gg.gif" alt="Animated Tech Graphic" width="400"/> </p>
 
-## <img src="assets/section-13.svg" width="100%" alt="QUOTE I LIVE BY"/>
+<img src="assets/section-13.svg" width="100%" alt="QUOTE I LIVE BY"/>
 
 <img src="assets/closing.svg" width="100%" alt="The future belongs to those who build it."/>
 
  <div align="center">
-   <table>
-     <tr>
-       <td>
    ☕ Fueled by caffeine, algorithms &amp; chaos.<br>
    🔥 Let's create something extraordinary.
-         </td>
-     </tr>
-   </table>
    </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=OG-SCARCE&label=Profile%20Visitors&color=2574BF&style=flat-square" alt="Visitor Count"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=1000&color=5EEAFF&center=true&vCenter=true&width=400&lines=Thanks+for+visiting.;Let's+build+something+that+matters.;Star+my+repos+if+you+like+my+work!" alt="Footer"/>
+<img src="assets/farewell.svg" width="100%" alt="Thanks for visiting. · Let’s build something that matters. · Star my repos if you like my work!"/>
 </p>
 
 <img src="assets/logout.svg" width="100%" alt="Keep building"/>
-
-<img src="assets/line.svg" width="100%" alt=""/>

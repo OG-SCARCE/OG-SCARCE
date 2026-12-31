@@ -4,10 +4,10 @@
 .spin{animation:spin 38s linear infinite}.back{animation:spin 25s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-}</style>
+}@media(prefers-color-scheme:light){text{fill:#0b4266}text.bright{fill:#e4fbff}}</style>
 <defs>
 <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#81b9ff" opacity=".16"/></pattern>
 <linearGradient id="edge" x2="1" y2=".25"><stop stop-color="#247bff"/><stop offset=".62" stop-color="#233656"/><stop offset="1" stop-color="#41dbed"/></linearGradient>
 <radialGradient id="bg" cx=".82" cy=".45" r=".72"><stop stop-color="#061933"/><stop offset="1" stop-color="#020509"/></radialGradient>
 <radialGradient id="lens"><stop stop-color="#ecfeff"/><stop offset=".15" stop-color="#41dbed"/><stop offset=".45" stop-color="#1251ac"/><stop offset="1" stop-color="#080d21"/></radialGradient>
-</defs><rect x="1" y="1" width="488" height="203" rx="24" fill="url(#bg)" stroke="url(#edge)"/><rect x="2" y="2" width="486" height="201" rx="24" fill="url(#dots)" stroke="none"/><text x="28" y="42" font-size="19" fill="#69acff" font-family="M,monospace" text-anchor="start" >IoT  /  Python  /  C</text><text x="26" y="95" font-size="37" fill="#f4f7ff" font-family="S,sans-serif" text-anchor="start" >Smart Road Studs</text><text x="28" y="142" font-size="23" fill="#b7c7e1" font-family="S,sans-serif" text-anchor="start" >Solar-powered sensors for air</text><text x="28" y="173" font-size="23" fill="#b7c7e1" font-family="S,sans-serif" text-anchor="start" >quality and vehicle speed.</text><text x="432" y="52" font-size="32" fill="#f4f7ff" font-family="S,sans-serif" text-anchor="start" >↗</text></svg>
+</defs><text x="28" y="42" font-size="19" fill="#69acff" font-family="M,monospace" text-anchor="start" >IoT  /  Python  /  C</text><text x="26" y="95" font-size="37" fill="#f4f7ff" font-family="S,sans-serif" text-anchor="start" >Smart Road Studs</text><text x="28" y="142" font-size="23" fill="#b7c7e1" font-family="S,sans-serif" text-anchor="start" >Solar-powered sensors for air</text><text x="28" y="173" font-size="23" fill="#b7c7e1" font-family="S,sans-serif" text-anchor="start" >quality and vehicle speed.</text><text x="432" y="52" font-size="32" fill="#f4f7ff" font-family="S,sans-serif" text-anchor="start" >↗</text></svg>

@@ -4,10 +4,10 @@
 .spin{animation:spin 38s linear infinite}.back{animation:spin 25s linear infinite reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 
-}</style>
+}@media(prefers-color-scheme:light){text{fill:#0b4266}text.bright{fill:#e4fbff}}@media(prefers-reduced-motion:no-preference){path{animation:blink 2s ease-in-out infinite alternate}path:nth-of-type(2n){animation-delay:-1s}@keyframes blink{to{opacity:.15}}}</style>
 <defs>
 <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#81b9ff" opacity=".16"/></pattern>
 <linearGradient id="edge" x2="1" y2=".25"><stop stop-color="#247bff"/><stop offset=".62" stop-color="#233656"/><stop offset="1" stop-color="#41dbed"/></linearGradient>
 <radialGradient id="bg" cx=".82" cy=".45" r=".72"><stop stop-color="#061933"/><stop offset="1" stop-color="#020509"/></radialGradient>
 <radialGradient id="lens"><stop stop-color="#ffefdd"/><stop offset=".15" stop-color="#41dbed"/><stop offset=".45" stop-color="#9a163f"/><stop offset="1" stop-color="#080d21"/></radialGradient>
-</defs><rect x="1" y="1" width="998" height="88" rx="24" fill="url(#bg)" stroke="url(#edge)"/><rect x="2" y="2" width="996" height="86" rx="24" fill="url(#dots)" stroke="none"/><text x="32" y="54" font-size="22" fill="#5eeaff" font-family="M,monospace" text-anchor="start" >0x01</text><text x="128" y="60" font-family="B,monospace" font-size="39" fill="#e2fcff" textLength="156" lengthAdjust="spacingAndGlyphs">WHOAMI</text><path d="M931 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="1.0"/><path d="M921 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.89"/><path d="M911 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.78"/><path d="M901 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.6699999999999999"/><path d="M891 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.56"/></svg>
+</defs><text x="32" y="54" font-size="22" fill="#5eeaff" font-family="M,monospace" text-anchor="start" >0x01</text><text x="128" y="60" font-family="B,monospace" font-size="39" fill="#e2fcff" textLength="156" lengthAdjust="spacingAndGlyphs">WHOAMI</text><path d="M931 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="1.0"/><path d="M921 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.89"/><path d="M911 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.78"/><path d="M901 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.6699999999999999"/><path d="M891 34l-10 24" stroke="#5eeaff" stroke-width="5" opacity="0.56"/></svg>
