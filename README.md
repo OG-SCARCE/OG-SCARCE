@@ -315,4 +315,4 @@ class DigitalArchitect {
 <img src="assets/farewell.svg" width="100%" alt="Thanks for visiting. · Let’s build something that matters. · Star my repos if you like my work!"/>
 </p>
 
-<img src="assets/logout.svg" width="100%" alt="Keep building"/>
+<img src="assets/logout.svg" width="100%" alt="Keep building the future!"/>
