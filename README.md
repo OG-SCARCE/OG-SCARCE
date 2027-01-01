@@ -150,7 +150,8 @@ philosophy: "Code is poetry. Bugs are plot twists.
 <a href="https://github.com/OG-SCARCE/SPOTIFY-CLONE"><img src="assets/projects/repo-SPOTIFY-CLONE.svg" width="49%" alt="Spotify Clone"/></a> <a href="https://github.com/OG-SCARCE/LEETCODE"><img src="assets/projects/repo-LEETCODE.svg" width="49%" alt="LeetCode"/></a><br/>
 <a href="https://github.com/OG-SCARCE/PROGRAMMING-JOURNEY"><img src="assets/projects/repo-PROGRAMMING-JOURNEY.svg" width="49%" alt="Programming Journey"/></a> <a href="https://github.com/OG-SCARCE/SECTION-48-PROBLEM-DRIVEN-PROGRAMMING"><img src="assets/projects/repo-SECTION-48-PROBLEM-DRIVEN-PROGRAMMING.svg" width="49%" alt="Section 48 PDP"/></a><br/>
 <a href="https://github.com/OG-SCARCE/CIPHERSCHOOL-MONGODB-WORKSHOP"><img src="assets/projects/repo-CIPHERSCHOOL-MONGODB-WORKSHOP.svg" width="49%" alt="MongoDB Workshop"/></a> <a href="https://github.com/OG-SCARCE/SHADOW-FOX-INTERNSHIP"><img src="assets/projects/repo-SHADOW-FOX-INTERNSHIP.svg" width="49%" alt="ShadowFox Internship"/></a><br/>
-<a href="https://github.com/OG-SCARCE/SOLIDWORKS"><img src="assets/projects/repo-SOLIDWORKS.svg" width="49%" alt="SolidWorks Drone"/></a> <a href="https://github.com/OG-SCARCE?tab=repositories"><img src="assets/projects/all.svg" width="49%" alt="All repositories"/></a>
+<a href="https://github.com/OG-SCARCE/SOLIDWORKS"><img src="assets/projects/repo-SOLIDWORKS.svg" width="49%" alt="SolidWorks Drone"/></a> <a href="https://github.com/OG-SCARCE/GrooveDeck"><img src="assets/projects/repo-GrooveDeck.svg" width="49%" alt="Groovedeck"/></a><br/>
+<a href="https://github.com/OG-SCARCE?tab=repositories"><img src="assets/projects/all.svg" width="49%" alt="All repositories"/></a>
 </p>
 
 <!-- catalog:end -->
